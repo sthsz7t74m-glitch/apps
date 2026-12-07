@@ -1,4 +1,5 @@
-export const layouts={normal:['橋渡し','2本バーの間へ落とす','bridge'],wide:['末広がり','広い側へ移動','bridge'],angled:['斜めバー','角度のある支持バー','bridge'],threebar:['3本バー','3本の支持バー','bridge'],fourbar:['4本バー','4本の支持バー','bridge'],ledge:['乗せ橋','支持台から前落とし','floor'],flat:['平置き','平面から押し出す','floor'],spikes:['剣山','突起と摩擦を利用','floor'],ring:['Oリング付き箱','輪に爪を掛ける（近似）','special'],sphere:['球体キャッチ','球体を把持・転がす','special']};
+import {additions} from './stages.js?v=1.8.0';
+export const layouts={...additions,normal:['橋渡し','2本バーの間へ落とす','bridge'],wide:['末広がり','広い側へ移動','bridge'],angled:['斜めバー','平行な斜め支持バー','bridge'],threebar:['3本バー','3本の支持バー','bridge'],fourbar:['4本バー','4本の支持バー','bridge'],ledge:['乗せ橋','支持台から前落とし','floor'],flat:['平置き','平面から押し出す','floor'],spikes:['剣山','突起と摩擦を利用','floor'],ring:['Oリング付き箱','輪に爪を掛ける（近似）','special'],sphere:['球体キャッチ','球体を把持・転がす','special']};
 export const placements={normal:'標準',vertical:'縦ハメ途中',horizontal:'横ハメ途中',diagonal:'斜め配置'};
 export function illustration(key,c={}){
 const w=c.width||.19,d=c.depth||.26,h=c.height||.105,r=c.radius||.016,gap=c.gap||.16;

@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-25T16:23:20.512Z",
+  "generatedAt": "2026-12-25T21:28:50.144Z",
   "sourceMode": "rss",
-  "totalArticles": 360,
-  "totalClusters": 97,
+  "totalArticles": 358,
+  "totalClusters": 99,
   "succeededSources": 15,
   "failedSources": 3,
   "deduplication": {
@@ -17,35 +17,35 @@
       "name": "NHK NEWS WEB",
       "ok": true,
       "count": 7,
-      "fetchedAt": "2026-12-25T16:23:20.514Z"
+      "fetchedAt": "2026-12-25T21:28:50.145Z"
     },
     {
       "id": "asahi-news",
       "name": "朝日新聞デジタル",
       "ok": true,
       "count": 35,
-      "fetchedAt": "2026-12-25T16:23:20.568Z"
+      "fetchedAt": "2026-12-25T21:28:50.188Z"
     },
     {
       "id": "mainichi-news",
       "name": "毎日新聞",
       "ok": true,
       "count": 20,
-      "fetchedAt": "2026-12-25T16:23:20.570Z"
+      "fetchedAt": "2026-12-25T21:28:50.189Z"
     },
     {
       "id": "bbc-japanese",
       "name": "BBC News Japan",
       "ok": true,
       "count": 38,
-      "fetchedAt": "2026-12-25T16:23:20.572Z"
+      "fetchedAt": "2026-12-25T21:28:50.190Z"
     },
     {
       "id": "livedoor-news",
       "name": "ライブドアニュース",
       "ok": false,
       "count": 0,
-      "fetchedAt": "2026-12-25T16:23:20.573Z",
+      "fetchedAt": "2026-12-25T21:28:50.191Z",
       "error": "HTTP 404"
     },
     {
@@ -53,21 +53,21 @@
       "name": "ITmedia",
       "ok": true,
       "count": 50,
-      "fetchedAt": "2026-12-25T16:23:20.574Z"
+      "fetchedAt": "2026-12-25T21:28:50.192Z"
     },
     {
       "id": "impress-watch",
       "name": "Impress Watch",
       "ok": true,
       "count": 20,
-      "fetchedAt": "2026-12-25T16:23:20.574Z"
+      "fetchedAt": "2026-12-25T21:28:50.192Z"
     },
     {
       "id": "cnet-japan",
       "name": "CNET Japan",
       "ok": false,
       "count": 0,
-      "fetchedAt": "2026-12-25T16:23:20.575Z",
+      "fetchedAt": "2026-12-25T21:28:50.193Z",
       "error": "HTTP 404"
     },
     {
@@ -75,28 +75,28 @@
       "name": "GIGAZINE",
       "ok": true,
       "count": 30,
-      "fetchedAt": "2026-12-25T16:23:20.576Z"
+      "fetchedAt": "2026-12-25T21:28:50.194Z"
     },
     {
       "id": "ascii",
       "name": "ASCII.jp",
       "ok": true,
       "count": 30,
-      "fetchedAt": "2026-12-25T16:23:20.577Z"
+      "fetchedAt": "2026-12-25T21:28:50.194Z"
     },
     {
       "id": "pc-watch",
       "name": "PC Watch",
       "ok": true,
       "count": 20,
-      "fetchedAt": "2026-12-25T16:23:20.578Z"
+      "fetchedAt": "2026-12-25T21:28:50.195Z"
     },
     {
       "id": "internet-watch",
       "name": "INTERNET Watch",
       "ok": false,
       "count": 0,
-      "fetchedAt": "2026-12-25T16:23:20.579Z",
+      "fetchedAt": "2026-12-25T21:28:50.196Z",
       "error": "HTTP 404"
     },
     {
@@ -104,87 +104,50 @@
       "name": "AV Watch",
       "ok": true,
       "count": 20,
-      "fetchedAt": "2026-12-25T16:23:20.580Z"
+      "fetchedAt": "2026-12-25T21:28:50.196Z"
     },
     {
       "id": "game-watch",
       "name": "GAME Watch",
       "ok": true,
       "count": 29,
-      "fetchedAt": "2026-12-25T16:23:20.581Z"
+      "fetchedAt": "2026-12-25T21:28:50.197Z"
     },
     {
       "id": "jpcert",
       "name": "JPCERT/CC",
       "ok": true,
       "count": 25,
-      "fetchedAt": "2026-12-25T16:23:20.582Z"
+      "fetchedAt": "2026-12-25T21:28:50.198Z"
     },
     {
       "id": "jma-extra",
       "name": "気象庁 防災情報",
       "ok": true,
       "count": 30,
-      "fetchedAt": "2026-12-25T16:23:20.583Z"
+      "fetchedAt": "2026-12-25T21:28:50.198Z"
     },
     {
       "id": "google-japan",
       "name": "Google Japan Blog",
       "ok": true,
       "count": 25,
-      "fetchedAt": "2026-12-25T16:23:20.583Z"
+      "fetchedAt": "2026-12-25T21:28:50.199Z"
     },
     {
       "id": "openai-news",
       "name": "OpenAI News",
       "ok": true,
       "count": 25,
-      "fetchedAt": "2026-12-25T16:23:20.584Z"
+      "fetchedAt": "2026-12-25T21:28:50.200Z"
     }
   ],
   "items": [
     {
-      "id": "news-61f3f9760c1da130",
-      "title": "竜巻注意情報",
-      "summary": "【新潟県気象防災速報（竜巻注意）】上越は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。",
-      "fact": "【新潟県気象防災速報（竜巻注意）】上越は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "安全確保や交通、生活インフラに直結するため、自治体や公式機関の最新情報を確認する必要があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "気象・防災",
-      "tags": [
-        "気象・防災",
-        "防災"
-      ],
-      "minutes": 1,
-      "priority": 97,
-      "breaking": false,
-      "publishedAt": "2026-12-25T16:06:00.000Z",
-      "duplicateCount": 10,
-      "sources": [
-        {
-          "name": "気象庁 防災情報",
-          "type": "公式発表",
-          "url": "https://www.data.jma.go.jp/developer/xml/data/20261225160657_0_VPHW50_150000.xml",
-          "publishedAt": "2026-12-25T16:06:00.000Z"
-        }
-      ],
-      "confidence": 81,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "【新潟県気象防災速報（竜巻注意）】上越は、竜巻などの激しい突風が発生しやすい気象状況になっています。空の様子に注意してください。雷や急な風の変化など積乱雲が近づく兆しがある場合には、頑丈な建物内に移動するなど、安全確保に努めてください。落雷、ひょう、急な強い雨にも注意してください。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
       "id": "news-10e678da92bae55d",
       "title": "気象特別警報・警報・注意報",
-      "summary": "【長野県気象警報・注意報】北部、中部では、大雪や電線等への着雪に注意してください。北部では、落雷に注意してください。長野県では、濃霧による視程障害に注意してください。",
-      "fact": "【長野県気象警報・注意報】北部、中部では、大雪や電線等への着雪に注意してください。北部では、落雷に注意してください。長野県では、濃霧による視程障害に注意してください。",
+      "summary": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、高波に警戒してください。",
+      "fact": "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、高波に警戒してください。",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "安全確保や交通、生活インフラに直結するため、自治体や公式機関の最新情報を確認する必要があります。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -194,22 +157,22 @@
         "防災"
       ],
       "minutes": 1,
-      "priority": 92,
+      "priority": 94,
       "breaking": true,
-      "publishedAt": "2026-12-25T15:38:19.000Z",
-      "duplicateCount": 7,
+      "publishedAt": "2026-12-25T21:18:13.000Z",
+      "duplicateCount": 2,
       "sources": [
         {
           "name": "気象庁 防災情報",
           "type": "公式発表",
-          "url": "https://www.data.jma.go.jp/developer/xml/data/20261225153821_0_VPWW53_200000.xml",
-          "publishedAt": "2026-12-25T15:38:19.000Z"
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261225211813_0_VPWW53_460040.xml",
+          "publishedAt": "2026-12-25T21:18:13.000Z"
         }
       ],
-      "confidence": 79,
+      "confidence": 66,
       "consensus": "単独報道",
       "keyPoints": [
-        "【長野県気象警報・注意報】北部、中部では、大雪や電線等への着雪に注意してください。北部では、落雷に注意してください。長野県では、濃霧による視程障害に注意してください。",
+        "【奄美地方（鹿児島県）気象警報・注意報】奄美地方では、高波に警戒してください。",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -218,71 +181,34 @@
       "alternateTitles": []
     },
     {
-      "id": "news-d61299849ad0af2c",
-      "title": "タモリさん、Mステ司会卒業を発表 「今夜、最後の出演になります」",
-      "summary": "タモリさん、Mステ司会卒業を発表 「今夜、最後の出演になります」",
-      "fact": "タモリさん、Mステ司会卒業を発表 「今夜、最後の出演になります」",
+      "id": "news-d0799693e393f8bf",
+      "title": "札幌国際大の新学長に阿井英二郎氏 日ハム元ヘッドコーチ",
+      "summary": "札幌国際大の新学長に阿井英二郎氏 日ハム元ヘッドコーチ",
+      "fact": "札幌国際大の新学長に阿井英二郎氏 日ハム元ヘッドコーチ",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
+      "category": "国際",
       "tags": [
-        "国内"
+        "国際"
       ],
       "minutes": 1,
-      "priority": 87,
-      "breaking": true,
-      "publishedAt": "2026-12-25T11:25:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT3Q3PVDTUCVL050M.html",
-          "publishedAt": "2026-12-25T11:25:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "タモリさん、Mステ司会卒業を発表 「今夜、最後の出演になります」",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-2817e5c00df0a26d",
-      "title": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
-      "summary": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
-      "fact": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "安全確保や交通、生活インフラに直結するため、自治体や公式機関の最新情報を確認する必要があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "気象・防災",
-      "tags": [
-        "気象・防災",
-        "防災"
-      ],
-      "minutes": 1,
-      "priority": 84,
-      "breaking": true,
-      "publishedAt": "2026-12-25T14:02:04.000Z",
+      "priority": 85,
+      "breaking": false,
+      "publishedAt": "2026-12-25T21:15:11.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "毎日新聞",
           "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/040/450000c",
-          "publishedAt": "2026-12-25T14:02:04.000Z"
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/310/157000c",
+          "publishedAt": "2026-12-25T21:15:11.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
+        "札幌国際大の新学長に阿井英二郎氏 日ハム元ヘッドコーチ",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -291,46 +217,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-be927c8b926a8be1",
-      "title": "スマホで「麻雀ファイトガール」が遊べるように！ コナステ版制作決定アーケード版とデータ連動可能。コミケ109で最速試遊を実施",
-      "summary": "コナミアーケードゲームスは12月25日、コナステ版「麻雀ファイトガール」の制作が決定したことを発表した。合わせて、事前登録が開始されている。",
-      "fact": "コナミアーケードゲームスは12月25日、コナステ版「麻雀ファイトガール」の制作が決定したことを発表した。合わせて、事前登録が開始されている。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム"
-      ],
-      "minutes": 1,
-      "priority": 81,
-      "breaking": true,
-      "publishedAt": "2026-12-25T10:51:48.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GAME Watch",
-          "type": "専門メディア",
-          "url": "https://game.watch.impress.co.jp/docs/news/2168290.html",
-          "publishedAt": "2026-12-25T10:51:48.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "コナミアーケードゲームスは12月25日、コナステ版「麻雀ファイトガール」の制作が決定したことを発表した。合わせて、事前登録が開始されている。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-c9d8963ac5d33bcb",
-      "title": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
-      "summary": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
-      "fact": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "id": "news-98b00290ea67e48f",
+      "title": "移民と社会:労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
+      "summary": "移民と社会:労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
+      "fact": "移民と社会:労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -339,22 +229,58 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 80,
+      "priority": 83,
       "breaking": false,
-      "publishedAt": "2026-12-25T15:31:35.000Z",
+      "publishedAt": "2026-12-25T21:01:20.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261224/k00/00m/030/266000c",
+          "publishedAt": "2026-12-25T21:01:20.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "移民と社会:労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-9f376c2f22aff732",
+      "title": "治安重視の若者は高市内閣の支持率高い傾向 「不安」の最多は物価高",
+      "summary": "治安重視の若者は高市内閣の支持率高い傾向 「不安」の最多は物価高",
+      "fact": "治安重視の若者は高市内閣の支持率高い傾向 「不安」の最多は物価高",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "経済",
+      "tags": [
+        "経済"
+      ],
+      "minutes": 1,
+      "priority": 83,
+      "breaking": false,
+      "publishedAt": "2026-12-25T21:01:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "朝日新聞デジタル",
           "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html",
-          "publishedAt": "2026-12-25T15:31:35.000Z"
+          "url": "http://www.asahi.com/articles/ASVDS32F7VDSUTFK003M.html",
+          "publishedAt": "2026-12-25T21:01:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+        "治安重視の若者は高市内閣の支持率高い傾向 「不安」の最多は物価高",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -363,35 +289,34 @@
       "alternateTitles": []
     },
     {
-      "id": "news-aba2229a21f97f6f",
-      "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
-      "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
-      "fact": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
+      "id": "news-a3b021c9874790a5",
+      "title": "「核実験をやられたら大変困る」 村山訪中後、的中した外務省の不安",
+      "summary": "「核実験をやられたら大変困る」 村山訪中後、的中した外務省の不安",
+      "fact": "「核実験をやられたら大変困る」 村山訪中後、的中した外務省の不安",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
+      "category": "国内",
       "tags": [
-        "AI・IT",
-        "Microsoft"
+        "国内"
       ],
-      "minutes": 2,
-      "priority": 77,
+      "minutes": 1,
+      "priority": 81,
       "breaking": false,
-      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "publishedAt": "2026-12-25T21:01:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261226-batteryhub",
-          "publishedAt": "2026-12-25T15:00:00.000Z"
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDJ36V9VDJUTFK001M.html",
+          "publishedAt": "2026-12-25T21:01:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wi…",
+        "「核実験をやられたら大変困る」 村山訪中後、的中した外務省の不安",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -400,10 +325,82 @@
       "alternateTitles": []
     },
     {
-      "id": "news-82d1ec04b8619377",
-      "title": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
-      "summary": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
-      "fact": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+      "id": "news-51a11f54a67f2f64",
+      "title": "府県気象解説情報",
+      "summary": "【福井県気象解説情報（高波・大雪・落雷）】福井県では、２６日夕方にかけてうねりを伴った高波に警戒してください。２６日夕方から２７日夜遅くにかけて、大雪による交通障害に注意・警戒してください。また、２７日夜遅くにかけて落雷や竜巻などの激しい突風、降ひょうに注意してください。",
+      "fact": "【福井県気象解説情報（高波・大雪・落雷）】福井県では、２６日夕方にかけてうねりを伴った高波に警戒してください。２６日夕方から２７日夜遅くにかけて、大雪による交通障害に注意・警戒してください。また、２７日夜遅くにかけて落雷や竜巻などの激しい突風、降ひょうに注意してください。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "安全確保や交通、生活インフラに直結するため、自治体や公式機関の最新情報を確認する必要があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "気象・防災",
+      "tags": [
+        "気象・防災"
+      ],
+      "minutes": 1,
+      "priority": 78,
+      "breaking": false,
+      "publishedAt": "2026-12-25T21:25:39.000Z",
+      "duplicateCount": 13,
+      "sources": [
+        {
+          "name": "気象庁 防災情報",
+          "type": "公式発表",
+          "url": "https://www.data.jma.go.jp/developer/xml/data/20261225212539_0_VPFJ51_013000.xml",
+          "publishedAt": "2026-12-25T21:25:39.000Z"
+        }
+      ],
+      "confidence": 81,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "【福井県気象解説情報（高波・大雪・落雷）】福井県では、２６日夕方にかけてうねりを伴った高波に警戒してください。２６日夕方から２７日夜遅くにかけて、大雪による交通障害に注意・警戒してください。また、２７日夜遅くにかけて落雷や竜巻などの激しい突風、降ひょうに注意してください。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-f8caaab294b2d939",
+      "title": "移民と社会:スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+      "summary": "移民と社会:スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+      "fact": "移民と社会:スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 78,
+      "breaking": false,
+      "publishedAt": "2026-12-25T21:00:17.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261224/k00/00m/040/220000c",
+          "publishedAt": "2026-12-25T21:00:17.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "移民と社会:スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-4a153b6315d704da",
+      "title": "久しぶりに帰省したら親の様子がおかしい… 注意したい5つの異変",
+      "summary": "久しぶりに帰省したら親の様子がおかしい… 注意したい5つの異変",
+      "fact": "久しぶりに帰省したら親の様子がおかしい… 注意したい5つの異変",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -414,20 +411,56 @@
       "minutes": 1,
       "priority": 76,
       "breaking": false,
-      "publishedAt": "2026-12-25T15:25:24.000Z",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "朝日新聞デジタル",
           "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html",
-          "publishedAt": "2026-12-25T15:25:24.000Z"
+          "url": "http://www.asahi.com/articles/ASVDH2S8PVDHUTFL01XM.html",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+        "久しぶりに帰省したら親の様子がおかしい… 注意したい5つの異変",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-cc3b35b551bf3e43",
+      "title": "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？",
+      "summary": "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？",
+      "fact": "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "経済",
+      "tags": [
+        "経済"
+      ],
+      "minutes": 1,
+      "priority": 73,
+      "breaking": false,
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDS2TY1VDSUTFK01ZM.html",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -448,7 +481,7 @@
         "ゲーム"
       ],
       "minutes": 1,
-      "priority": 74,
+      "priority": 72,
       "breaking": false,
       "publishedAt": "2026-12-25T15:00:00.000Z",
       "duplicateCount": 1,
@@ -472,10 +505,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-f0217e839eb9ccf9",
-      "title": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
-      "summary": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
-      "fact": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
+      "id": "news-89d8f72fa7df217d",
+      "title": "平泳ぎ世界記録の大橋信選手などに「感動大阪大賞」 府が26人選出",
+      "summary": "平泳ぎ世界記録の大橋信選手などに「感動大阪大賞」 府が26人選出",
+      "fact": "平泳ぎ世界記録の大橋信選手などに「感動大阪大賞」 府が26人選出",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -484,22 +517,59 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 73,
+      "priority": 71,
       "breaking": false,
-      "publishedAt": "2026-12-25T15:02:19.000Z",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "毎日新聞",
+          "name": "朝日新聞デジタル",
           "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/310/422000c",
-          "publishedAt": "2026-12-25T15:02:19.000Z"
+          "url": "http://www.asahi.com/articles/ASVDT33CYVDTOXIE03TM.html",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
+        "平泳ぎ世界記録の大橋信選手などに「感動大阪大賞」 府が26人選出",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-aba2229a21f97f6f",
+      "title": "無料でWindowsのタスクバーのトレイにワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量を表示できる「BatteryHub」",
+      "summary": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
+      "fact": "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wireless Battery」という名称でしたが、バージョン1.1.0よりBatteryHubへと改名されました。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT",
+        "Microsoft"
+      ],
+      "minutes": 2,
+      "priority": 71,
+      "breaking": false,
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261226-batteryhub",
+          "publishedAt": "2026-12-25T15:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "「BatteryHub」はLogitech・Razer・SteelSeries・Corsair・HyperXなど、多岐にわたるブランドのワイヤレスマウス・キーボード・ヘッドセット・コントローラーのバッテリー残量をWindowsのタスクバーのトレイに分かりやすく表示するソフトウェアです。以前は「Wi…",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -520,7 +590,7 @@
         "ゲーム"
       ],
       "minutes": 1,
-      "priority": 70,
+      "priority": 68,
       "breaking": false,
       "publishedAt": "2026-12-25T15:00:00.000Z",
       "duplicateCount": 1,
@@ -544,6 +614,42 @@
       "alternateTitles": []
     },
     {
+      "id": "news-348785ca74278633",
+      "title": "「積極財政」全開 税収頼みの151兆円予算、乏しかった健全化機運",
+      "summary": "「積極財政」全開 税収頼みの151兆円予算、乏しかった健全化機運",
+      "fact": "「積極財政」全開 税収頼みの151兆円予算、乏しかった健全化機運",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 67,
+      "breaking": false,
+      "publishedAt": "2026-12-25T21:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDT4VQ6VDTULFA01DM.html",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "「積極財政」全開 税収頼みの151兆円予算、乏しかった健全化機運",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
       "id": "news-fa9717b8947f076e",
       "title": "一般的な光学ドライブでCDや片面一層のDVD・Blu-rayの記録面に目に見える画像を焼き付けられる「Disc Image Studio」",
       "summary": "光ディスクの盤面にイラストや文字を焼き付けるには、かつて専用ドライブや専用メディアが必要でした。そこでレーザーで信号を刻む物理層規格に沿って書き込み用データを生成し、一般的な光学ドライブと通常のCDや片面一層のDVD・Blu-rayだけで記録面に目に見える画像を描き出せるほか、通常のデータ保存との両立や実験的なカラー描画にも対応した無料のオープンソースツールが「Disc Image Studio」です。 続きを読む...",
@@ -556,7 +662,7 @@
         "AI・IT"
       ],
       "minutes": 2,
-      "priority": 70,
+      "priority": 66,
       "breaking": false,
       "publishedAt": "2026-12-25T14:00:00.000Z",
       "duplicateCount": 1,
@@ -580,350 +686,6 @@
       "alternateTitles": []
     },
     {
-      "id": "news-8e59950f08d534db",
-      "title": "[ITmedia Mobile] セカンドストリートで5万4059件のクレカ情報が漏えい 再発行費用は会社負担、お見舞い金も用意へ",
-      "summary": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。",
-      "fact": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
-      "tags": [
-        "AI・IT"
-      ],
-      "minutes": 1,
-      "priority": 70,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:13:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ITmedia",
-          "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
-          "publishedAt": "2026-12-25T12:13:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-9464ecfa9863c246",
-      "title": "[ITmedia Mobile] 10代は「PayPay経済圏」、20代以降は「楽天経済圏」を意識 きっかけは？ MMDが調査",
-      "summary": "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
-      "fact": "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "経済",
-      "tags": [
-        "経済"
-      ],
-      "minutes": 1,
-      "priority": 70,
-      "breaking": false,
-      "publishedAt": "2026-12-25T08:01:00.000Z",
-      "duplicateCount": 2,
-      "sources": [
-        {
-          "name": "ITmedia",
-          "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news079.html",
-          "publishedAt": "2026-12-25T08:01:00.000Z"
-        },
-        {
-          "name": "Impress Watch",
-          "type": "専門メディア",
-          "url": "https://www.watch.impress.co.jp/docs/news/2168041.html",
-          "publishedAt": "2026-12-25T04:39:56.000Z"
-        }
-      ],
-      "confidence": 70,
-      "consensus": "複数ソース",
-      "keyPoints": [
-        "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
-        "2つの配信元が同じテーマを報じています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 2,
-      "alternateTitles": [
-        "最も使われるのは楽天ポイント、人に薦めたいのはPayPay経済圏 MMD調査"
-      ]
-    },
-    {
-      "id": "news-d49d01e5680f608e",
-      "title": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
-      "summary": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
-      "fact": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 69,
-      "breaking": false,
-      "publishedAt": "2026-12-25T14:24:50.000Z",
-      "duplicateCount": 3,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/458000c",
-          "publishedAt": "2026-12-25T14:24:50.000Z"
-        }
-      ],
-      "confidence": 62,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 3,
-      "alternateTitles": [
-        "リンクサイド:友野一希は5位 「幸せな2分40秒でした」 全日本フィギュア",
-        "リンクサイド:2位の中田璃士「初めてこんなに集中した」 全日本フィギュア"
-      ]
-    },
-    {
-      "id": "news-ea493be23f3f244b",
-      "title": "アニメ「CLANNAD」、TBSで1月から再放送。地上波初のHDマスター版",
-      "summary": "TBSは、アニメ放送20周年を記念して「CLANNAD」全22話を、2027年1月14日深夜1時28分より再放送する。地上波では初となるHDマスター版で、毎週2話ずつ放送。",
-      "fact": "TBSは、アニメ放送20周年を記念して「CLANNAD」全22話を、2027年1月14日深夜1時28分より再放送する。地上波では初となるHDマスター版で、毎週2話ずつ放送。",
-      "background": "同じテーマを2つの配信元が報じています。見出しと公開概要を照合し、重なる事実を中心に整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
-      "tags": [
-        "AI・IT"
-      ],
-      "minutes": 1,
-      "priority": 68,
-      "breaking": false,
-      "publishedAt": "2026-12-25T03:21:04.000Z",
-      "duplicateCount": 2,
-      "sources": [
-        {
-          "name": "AV Watch",
-          "type": "専門メディア",
-          "url": "https://av.watch.impress.co.jp/docs/news/2168011.html",
-          "publishedAt": "2026-12-25T03:21:04.000Z"
-        },
-        {
-          "name": "GAME Watch",
-          "type": "専門メディア",
-          "url": "https://game.watch.impress.co.jp/docs/news/2167949.html",
-          "publishedAt": "2026-12-25T01:58:14.000Z"
-        }
-      ],
-      "confidence": 70,
-      "consensus": "複数ソース",
-      "keyPoints": [
-        "TBSは、アニメ放送20周年を記念して「CLANNAD」全22話を、2027年1月14日深夜1時28分より再放送する。地上波では初となるHDマスター版で、毎週2話ずつ放送。",
-        "2つの配信元が同じテーマを報じています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-51a11f54a67f2f64",
-      "title": "府県気象解説情報",
-      "summary": "【東京都気象解説情報（大雨・落雷・突風）】伊豆諸島では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。",
-      "fact": "【東京都気象解説情報（大雨・落雷・突風）】伊豆諸島では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "安全確保や交通、生活インフラに直結するため、自治体や公式機関の最新情報を確認する必要があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "気象・防災",
-      "tags": [
-        "気象・防災",
-        "防災"
-      ],
-      "minutes": 1,
-      "priority": 67,
-      "breaking": false,
-      "publishedAt": "2026-12-25T14:00:17.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "気象庁 防災情報",
-          "type": "公式発表",
-          "url": "https://www.data.jma.go.jp/developer/xml/data/20261225140018_0_VPFJ51_130000.xml",
-          "publishedAt": "2026-12-25T14:00:17.000Z"
-        }
-      ],
-      "confidence": 64,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "【東京都気象解説情報（大雨・落雷・突風）】伊豆諸島では、警報級の大雨や落雷、竜巻などの激しい突風の可能性は低くなりました。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-60c03445ab3c09a0",
-      "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "summary": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "fact": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "経済",
-      "tags": [
-        "経済"
-      ],
-      "minutes": 1,
-      "priority": 67,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:44:11.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html",
-          "publishedAt": "2026-12-25T12:44:11.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-731073defef7f37e",
-      "title": "窓は手回し、スピーカーも別売り 米国最安EVの割り切り方がすごい",
-      "summary": "米Slate Autoが約403万円からの電動ピックアップトラック「Slate Truck」の生産を開始した。窓は手回し式でディスプレイオーディオも非搭載。別売りのキットで5人乗りSUVにも変身する。",
-      "fact": "米Slate Autoが約403万円からの電動ピックアップトラック「Slate Truck」の生産を開始した。窓は手回し式でディスプレイオーディオも非搭載。別売りのキットで5人乗りSUVにも変身する。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
-      "tags": [
-        "国際",
-        "自動車"
-      ],
-      "minutes": 1,
-      "priority": 67,
-      "breaking": false,
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ASCII.jp",
-          "type": "専門メディア",
-          "url": "https://ascii.jp/elem/000/004/464/4464582?rss",
-          "publishedAt": "2026-12-25T10:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "米Slate Autoが約403万円からの電動ピックアップトラック「Slate Truck」の生産を開始した。窓は手回し式でディスプレイオーディオも非搭載。別売りのキットで5人乗りSUVにも変身する。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-97e9136e1a23d252",
-      "title": "Core Ultra 7＆RTX 5080搭載PCが9万円引き！ パソコンショップSEVEN限定セール",
-      "summary": "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。",
-      "fact": "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム",
-        "セブンアール（本文URL自動アフィ化、…"
-      ],
-      "minutes": 1,
-      "priority": 66,
-      "breaking": false,
-      "publishedAt": "2026-12-25T15:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ASCII.jp",
-          "type": "専門メディア",
-          "url": "https://ascii.jp/elem/000/004/463/4463606?rss",
-          "publishedAt": "2026-12-25T15:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-6d834fcb4bba7611",
-      "title": "寝る直前のコップ1杯の水で翌朝の気分が改善、ただし夜中のトイレは約3倍に",
-      "summary": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
-      "fact": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "科学・文化",
-      "tags": [
-        "科学・文化"
-      ],
-      "minutes": 1,
-      "priority": 66,
-      "breaking": false,
-      "publishedAt": "2026-12-25T11:35:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-plain-water-before-bedtime",
-          "publishedAt": "2026-12-25T11:35:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
       "id": "news-6df5fc7f8ff4a606",
       "title": "取っ手にちょこんと乗ったスライムがかわいい「スマイルスライム マグカップ スライム/はぐれメタル」が本日より販売！",
       "summary": "「ドラゴンクエスト」シリーズのグッズブランド「スマイルスライム」より「スライム」と「はぐれメタル」のマグカップがスクウェア・エニックスe-STOREで12月26日に販売される。価格は各1,980円。",
@@ -936,7 +698,7 @@
         "ゲーム"
       ],
       "minutes": 1,
-      "priority": 65,
+      "priority": 64,
       "breaking": false,
       "publishedAt": "2026-12-25T15:00:00.000Z",
       "duplicateCount": 1,
@@ -960,10 +722,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-4ec0044010bb4da5",
-      "title": "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
-      "summary": "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
-      "fact": "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
+      "id": "news-de8e14ccf6f9cf0a",
+      "title": "「素朴な友好感情に影」 村山首相訪中へ人権・台湾めぐる日中の攻防",
+      "summary": "「素朴な友好感情に影」 村山首相訪中へ人権・台湾めぐる日中の攻防",
+      "fact": "「素朴な友好感情に影」 村山首相訪中へ人権・台湾めぐる日中の攻防",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -972,130 +734,22 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 64,
-      "breaking": false,
-      "publishedAt": "2026-12-25T14:13:19.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/454000c",
-          "publishedAt": "2026-12-25T14:13:19.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-44bda9abb27f095f",
-      "title": "映画「バイオハザード」27年3月に4Kブルーレイ化。“配達人”バッグ風ケース仕様",
-      "summary": "ザック・クレッガー監督の映画「バイオハザード」が、2027年3月17日に4K Ultra HD Blu-ray／Blu-ray化される。価格は4K UHD＋BDセットが7,590円、BD＋DVDセットが5,390円。同日にBDとDVDのレンタルも始まる。発売・販売元はハピネット・メディアマーケティング。",
-      "fact": "ザック・クレッガー監督の映画「バイオハザード」が、2027年3月17日に4K Ultra HD Blu-ray／Blu-ray化される。価格は4K UHD＋BDセットが7,590円、BD＋DVDセットが5,390円。同日にBDとDVDのレンタルも始まる。発売・販売元はハピネット・メディアマーケティング。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "科学・文化",
-      "tags": [
-        "科学・文化"
-      ],
-      "minutes": 1,
-      "priority": 64,
-      "breaking": false,
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "AV Watch",
-          "type": "専門メディア",
-          "url": "https://av.watch.impress.co.jp/docs/news/2168080.html",
-          "publishedAt": "2026-12-25T10:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "ザック・クレッガー監督の映画「バイオハザード」が、2027年3月17日に4K Ultra HD Blu-ray／Blu-ray化される。価格は4K UHD＋BDセットが7,590円、BD＋DVDセットが5,390円。同日にBDとDVDのレンタルも始まる。発売・販売元はハピネット・メディアマーケティ…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-256fd652a95e2f60",
-      "title": "KDDI、「INFOBAR ZERO」発売 通話・SMS特化の“ダムフォン”",
-      "summary": "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
-      "fact": "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
-      "tags": [
-        "国際"
-      ],
-      "minutes": 1,
       "priority": 63,
       "breaking": false,
-      "publishedAt": "2026-12-25T08:25:18.000Z",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "Impress Watch",
-          "type": "専門メディア",
-          "url": "https://www.watch.impress.co.jp/docs/news/2168154.html",
-          "publishedAt": "2026-12-25T08:25:18.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-190ce8f5301bd6a1",
-      "title": "ローマ教皇、「クリスマスの平和」の拡大を祈る ウクライナとロシアの停戦続く中",
-      "summary": "キリスト教カトリック教会の教皇レオ14世は24日、ヴァチカンの聖ペトロ大聖堂でクリスマス・イブのミサを執り行い、世界中に「クリスマスの平和」が訪れるよう祈った。",
-      "fact": "キリスト教カトリック教会の教皇レオ14世は24日、ヴァチカンの聖ペトロ大聖堂でクリスマス・イブのミサを執り行い、世界中に「クリスマスの平和」が訪れるよう祈った。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
-      "tags": [
-        "国際"
-      ],
-      "minutes": 1,
-      "priority": 62,
-      "breaking": false,
-      "publishedAt": "2026-12-25T06:29:34.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "BBC News Japan",
+          "name": "朝日新聞デジタル",
           "type": "報道機関",
-          "url": "https://www.bbc.com/japanese/articles/cv6224kg3w0wo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T06:29:34.000Z"
+          "url": "http://www.asahi.com/articles/ASVDJ33ZGVDJUTFK007M.html",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "キリスト教カトリック教会の教皇レオ14世は24日、ヴァチカンの聖ペトロ大聖堂でクリスマス・イブのミサを執り行い、世界中に「クリスマスの平和」が訪れるよう祈った。",
+        "「素朴な友好感情に影」 村山首相訪中へ人権・台湾めぐる日中の攻防",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -1104,35 +758,35 @@
       "alternateTitles": []
     },
     {
-      "id": "news-95ae5762fa8b574f",
-      "title": "[ITmedia Mobile] 付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）",
-      "summary": "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
-      "fact": "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
+      "id": "news-97e9136e1a23d252",
+      "title": "Core Ultra 7＆RTX 5080搭載PCが9万円引き！ パソコンショップSEVEN限定セール",
+      "summary": "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。",
+      "fact": "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送料無料。",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
       "category": "ゲーム",
       "tags": [
         "ゲーム",
-        "任天堂"
+        "セブンアール（本文URL自動アフィ化、…"
       ],
       "minutes": 1,
-      "priority": 61,
+      "priority": 63,
       "breaking": false,
-      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "publishedAt": "2026-12-25T15:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "ITmedia",
+          "name": "ASCII.jp",
           "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html",
-          "publishedAt": "2026-12-25T12:00:00.000Z"
+          "url": "https://ascii.jp/elem/000/004/463/4463606?rss",
+          "publishedAt": "2026-12-25T15:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
+        "パソコンショップSEVENは、12月26日に24時間限定セールを開催する。ゲーミングPCやデスクトップPCなど全10商品が最大9万円オフ。Core Ultra 7 265KFとGeForce RTX 5080を搭載した「ZEFT Z55HS」は74万9800円（税抜）で販売する。対象商品はすべて送…",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -1141,10 +795,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-bb9e29ea2ad8f11a",
-      "title": "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
-      "summary": "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
-      "fact": "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
+      "id": "news-e84167022ebede5b",
+      "title": "性の学びをすべての人に 「包括的性教育」を伝える助産師",
+      "summary": "性の学びをすべての人に 「包括的性教育」を伝える助産師",
+      "fact": "性の学びをすべての人に 「包括的性教育」を伝える助産師",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -1155,28 +809,62 @@
       "minutes": 1,
       "priority": 60,
       "breaking": false,
-      "publishedAt": "2026-12-25T14:01:40.000Z",
-      "duplicateCount": 2,
+      "publishedAt": "2026-12-25T20:45:11.000Z",
+      "duplicateCount": 1,
       "sources": [
         {
           "name": "毎日新聞",
           "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/451000c",
-          "publishedAt": "2026-12-25T14:01:40.000Z"
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/310/013000c",
+          "publishedAt": "2026-12-25T20:45:11.000Z"
         }
       ],
-      "confidence": 59,
+      "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
+        "性の学びをすべての人に 「包括的性教育」を伝える助産師",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
       "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 2,
-      "alternateTitles": [
-        "首位発進の三浦佳生「久々にゾクゾクした」 全日本フィギュア"
-      ]
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-6d834fcb4bba7611",
+      "title": "寝る直前のコップ1杯の水で翌朝の気分が改善、ただし夜中のトイレは約3倍に",
+      "summary": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
+      "fact": "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "科学・文化",
+      "tags": [
+        "科学・文化"
+      ],
+      "minutes": 1,
+      "priority": 60,
+      "breaking": false,
+      "publishedAt": "2026-12-25T11:35:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261225-plain-water-before-bedtime",
+          "publishedAt": "2026-12-25T11:35:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "寝ている間にも人間の体からは汗や呼吸を通じて水分が失われるため、寝る前に水を飲む習慣がある人も多いはず。産業技術総合研究所の甲斐田幸佐主任研究員らの研究チームが行った実験で、寝る直前にコップ1杯の水を飲むと翌朝の気分が改善する可能性があることが明らかになりました。 続きを読む...",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
     },
     {
       "id": "news-d2d250235e13b214",
@@ -1191,7 +879,7 @@
         "AI・IT"
       ],
       "minutes": 1,
-      "priority": 60,
+      "priority": 59,
       "breaking": false,
       "publishedAt": "2026-12-25T13:30:00.000Z",
       "duplicateCount": 1,
@@ -1228,7 +916,7 @@
         "トピックス"
       ],
       "minutes": 1,
-      "priority": 60,
+      "priority": 59,
       "breaking": false,
       "publishedAt": "2026-12-25T13:30:00.000Z",
       "duplicateCount": 1,
@@ -1252,106 +940,35 @@
       "alternateTitles": []
     },
     {
-      "id": "news-f0349d6aa1f0529b",
-      "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
-      "summary": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 続きを読む...",
-      "fact": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 続きを読む...",
+      "id": "news-2817e5c00df0a26d",
+      "title": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
+      "summary": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
+      "fact": "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "importance": "安全確保や交通、生活インフラに直結するため、自治体や公式機関の最新情報を確認する必要があります。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
+      "category": "気象・防災",
       "tags": [
-        "国際"
+        "気象・防災",
+        "防災"
       ],
       "minutes": 1,
       "priority": 58,
       "breaking": false,
-      "publishedAt": "2026-12-25T09:30:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-ai-credit-citations",
-          "publishedAt": "2026-12-25T09:30:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 続…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-cbec3a3ade8d4db9",
-      "title": "2026年12月25日のヘッドラインニュース",
-      "summary": "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10億ドル(約1600億円)を突破しています。 続きを読む...",
-      "fact": "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10億ドル(約1600億円)を突破しています。 続きを読む...",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "科学・文化",
-      "tags": [
-        "科学・文化"
-      ],
-      "minutes": 1,
-      "priority": 56,
-      "breaking": false,
-      "publishedAt": "2026-12-25T10:05:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-headline",
-          "publishedAt": "2026-12-25T10:05:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-1632c093c9fffdc1",
-      "title": "カバンからカギを盗み女性宅に侵入疑い 福岡市職員を懲戒免職",
-      "summary": "カバンからカギを盗み女性宅に侵入疑い 福岡市職員を懲戒免職",
-      "fact": "カバンからカギを盗み女性宅に侵入疑い 福岡市職員を懲戒免職",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 55,
-      "breaking": false,
-      "publishedAt": "2026-12-25T14:01:12.000Z",
+      "publishedAt": "2026-12-25T14:02:04.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "毎日新聞",
           "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/310/370000c",
-          "publishedAt": "2026-12-25T14:01:12.000Z"
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/040/450000c",
+          "publishedAt": "2026-12-25T14:02:04.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "カバンからカギを盗み女性宅に侵入疑い 福岡市職員を懲戒免職",
+        "北海道・三陸沖後発地震注意情報、終了も「日ごろの備えを」",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -1360,82 +977,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-7536212b2033d779",
-      "title": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
-      "summary": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
-      "fact": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 55,
-      "breaking": false,
-      "publishedAt": "2026-12-25T14:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT4G6QVDTPIHB001M.html",
-          "publishedAt": "2026-12-25T14:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-7f9ad9739e3cc500",
-      "title": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
-      "summary": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
-      "fact": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
-      "tags": [
-        "国際"
-      ],
-      "minutes": 1,
-      "priority": 54,
-      "breaking": false,
-      "publishedAt": "2026-12-25T11:30:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT3JQHVDTUHBI01SM.html",
-          "publishedAt": "2026-12-25T11:30:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-27a3d8512a645e05",
-      "title": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場",
-      "summary": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。 続きを読む...",
-      "fact": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。 続きを読む...",
+      "id": "news-8e59950f08d534db",
+      "title": "[ITmedia Mobile] セカンドストリートで5万4059件のクレカ情報が漏えい 再発行費用は会社負担、お見舞い金も用意へ",
+      "summary": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。",
+      "fact": "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金の支給を予定している。",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -1444,22 +989,22 @@
         "AI・IT"
       ],
       "minutes": 1,
-      "priority": 53,
+      "priority": 58,
       "breaking": false,
-      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "publishedAt": "2026-12-25T12:13:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "GIGAZINE",
+          "name": "ITmedia",
           "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-live-commentator-kids-table-hockey",
-          "publishedAt": "2026-12-25T13:00:00.000Z"
+          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html",
+          "publishedAt": "2026-12-25T12:13:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。 続きを読む...",
+        "セカンドリテイリングは12月25日、セカンドストリート公式サイトへの不正アクセスに関する調査結果を発表した。6月22日から12月21日にかけてECサイトで入力されたクレジットカード情報や個人情報など5万4059件が外部に送信されていた。同社は対象ユーザーにカード再発行を依頼し、費用負担やお見舞い金…",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -1468,10 +1013,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-85aaa98ff1cf6ef5",
-      "title": "映画「Michael／マイケル」Prime Video独占配信開始",
-      "summary": "Prime Videoは、“キング・オブ・ポップ”ことマイケル・ジャクソンの伝説誕生の瞬間を描いた映画「Michael／マイケル」の独占配信を開始した。編集部で確認したところ、UHD、HDR10＋での配信。",
-      "fact": "Prime Videoは、“キング・オブ・ポップ”ことマイケル・ジャクソンの伝説誕生の瞬間を描いた映画「Michael／マイケル」の独占配信を開始した。編集部で確認したところ、UHD、HDR10＋での配信。",
+      "id": "news-44bda9abb27f095f",
+      "title": "映画「バイオハザード」27年3月に4Kブルーレイ化。“配達人”バッグ風ケース仕様",
+      "summary": "ザック・クレッガー監督の映画「バイオハザード」が、2027年3月17日に4K Ultra HD Blu-ray／Blu-ray化される。価格は4K UHD＋BDセットが7,590円、BD＋DVDセットが5,390円。同日にBDとDVDのレンタルも始まる。発売・販売元はハピネット・メディアマーケティング。",
+      "fact": "ザック・クレッガー監督の映画「バイオハザード」が、2027年3月17日に4K Ultra HD Blu-ray／Blu-ray化される。価格は4K UHD＋BDセットが7,590円、BD＋DVDセットが5,390円。同日にBDとDVDのレンタルも始まる。発売・販売元はハピネット・メディアマーケティング。",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -1480,22 +1025,22 @@
         "科学・文化"
       ],
       "minutes": 1,
-      "priority": 52,
+      "priority": 58,
       "breaking": false,
-      "publishedAt": "2026-12-25T08:30:00.000Z",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "AV Watch",
           "type": "専門メディア",
-          "url": "https://av.watch.impress.co.jp/docs/news/2168155.html",
-          "publishedAt": "2026-12-25T08:30:00.000Z"
+          "url": "https://av.watch.impress.co.jp/docs/news/2168080.html",
+          "publishedAt": "2026-12-25T10:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "Prime Videoは、“キング・オブ・ポップ”ことマイケル・ジャクソンの伝説誕生の瞬間を描いた映画「Michael／マイケル」の独占配信を開始した。編集部で確認したところ、UHD、HDR10＋での配信。",
+        "ザック・クレッガー監督の映画「バイオハザード」が、2027年3月17日に4K Ultra HD Blu-ray／Blu-ray化される。価格は4K UHD＋BDセットが7,590円、BD＋DVDセットが5,390円。同日にBDとDVDのレンタルも始まる。発売・販売元はハピネット・メディアマーケティ…",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -1504,46 +1049,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-8ad2d270f40a22ef",
-      "title": "「国宝」初放送、「孤独のグルメ」大晦日SP、「VIVANT スペシャルエディション」など年末年始特番/配信情報",
-      "summary": "2026年も残りわずか。年末年始は、VIVANTの映画公開記念スペシャルエディションの放送や、大晦日の「第77回NHK紅白歌合戦」「孤独のグルメ2026大晦日スペシャル」、復活する「アメリカ横断ウルトラクイズ」、初放送となる映画「国宝」など、テレビも配信も話題作がそろう。12月25日から2027年1月4日までに楽しめる特番と配信を、放送局・サービスごとにまとめた。視聴や録画予約の参考にどうぞ。",
-      "fact": "2026年も残りわずか。年末年始は、VIVANTの映画公開記念スペシャルエディションの放送や、大晦日の「第77回NHK紅白歌合戦」「孤独のグルメ2026大晦日スペシャル」、復活する「アメリカ横断ウルトラクイズ」、初放送となる映画「国宝」など、テレビも配信も話題作がそろう。12月25日から2027年1月4日までに楽しめる特番と配信を、放送局・サービスごとにまとめた。視聴や録画予約の参考にどうぞ。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
-      "tags": [
-        "国際"
-      ],
-      "minutes": 2,
-      "priority": 52,
-      "breaking": false,
-      "publishedAt": "2026-12-25T07:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "AV Watch",
-          "type": "専門メディア",
-          "url": "https://av.watch.impress.co.jp/docs/topic/2167375.html",
-          "publishedAt": "2026-12-25T07:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "2026年も残りわずか。年末年始は、VIVANTの映画公開記念スペシャルエディションの放送や、大晦日の「第77回NHK紅白歌合戦」「孤独のグルメ2026大晦日スペシャル」、復活する「アメリカ横断ウルトラクイズ」、初放送となる映画「国宝」など、テレビも配信も話題作がそろう。12月25日から2027年…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-b75facea833b537a",
-      "title": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
-      "summary": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
-      "fact": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
+      "id": "news-f0908ba17f2bf78c",
+      "title": "「簗と関は注目だ」と語ったベテラン議員 国会閉会で口にしたのは…",
+      "summary": "「簗と関は注目だ」と語ったベテラン議員 国会閉会で口にしたのは…",
+      "fact": "「簗と関は注目だ」と語ったベテラン議員 国会閉会で口にしたのは…",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -1552,22 +1061,176 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 51,
+      "priority": 57,
       "breaking": false,
-      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "publishedAt": "2026-12-25T21:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "朝日新聞デジタル",
           "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT4H3XVDTPIHB00ZM.html",
-          "publishedAt": "2026-12-25T14:00:00.000Z"
+          "url": "http://www.asahi.com/articles/ASVDT1Q9CVDTUTFK009M.html",
+          "publishedAt": "2026-12-25T21:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
+        "「簗と関は注目だ」と語ったベテラン議員 国会閉会で口にしたのは…",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-2f724fdf34d7a5d3",
+      "title": "読む政治:大きな塊目指したはずが…細分化する立憲系野党 政権交代遠く",
+      "summary": "読む政治:大きな塊目指したはずが…細分化する立憲系野党 政権交代遠く",
+      "fact": "読む政治:大きな塊目指したはずが…細分化する立憲系野党 政権交代遠く",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 56,
+      "breaking": false,
+      "publishedAt": "2026-12-25T20:30:17.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/010/398000c",
+          "publishedAt": "2026-12-25T20:30:17.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "読む政治:大きな塊目指したはずが…細分化する立憲系野党 政権交代遠く",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-95ae5762fa8b574f",
+      "title": "[ITmedia Mobile] 付属品が見当たらないときは箱をよく確かめて――2026年を振り返る（5月編）",
+      "summary": "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
+      "fact": "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム",
+        "任天堂"
+      ],
+      "minutes": 1,
+      "priority": 56,
+      "breaking": false,
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "type": "専門メディア",
+          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news104.html",
+          "publishedAt": "2026-12-25T12:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "Nintendo Switch 2の箱にHDMIケーブルが入っていない――そういう問い合わせが増えたことから、任天堂が注意喚起をしました。これに限らず、「付属品が見当たらない」ということ、よくありますよね……。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-9464ecfa9863c246",
+      "title": "[ITmedia Mobile] 10代は「PayPay経済圏」、20代以降は「楽天経済圏」を意識 きっかけは？ MMDが調査",
+      "summary": "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
+      "fact": "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "経済",
+      "tags": [
+        "経済"
+      ],
+      "minutes": 1,
+      "priority": 56,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:01:00.000Z",
+      "duplicateCount": 2,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "type": "専門メディア",
+          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news079.html",
+          "publishedAt": "2026-12-25T08:01:00.000Z"
+        },
+        {
+          "name": "Impress Watch",
+          "type": "専門メディア",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168041.html",
+          "publishedAt": "2026-12-25T04:39:56.000Z"
+        }
+      ],
+      "confidence": 70,
+      "consensus": "複数ソース",
+      "keyPoints": [
+        "MMD研究所は「2026年12月ポイント経済圏のサービス利用に関する調査」の結果を発表。最も活用している共通ポイントは「楽天ポイント」で、経済圏を意識している人は前回調査より増加している。",
+        "2つの配信元が同じテーマを報じています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 2,
+      "alternateTitles": [
+        "最も使われるのは楽天ポイント、人に薦めたいのはPayPay経済圏 MMD調査"
+      ]
+    },
+    {
+      "id": "news-731073defef7f37e",
+      "title": "窓は手回し、スピーカーも別売り 米国最安EVの割り切り方がすごい",
+      "summary": "米Slate Autoが約403万円からの電動ピックアップトラック「Slate Truck」の生産を開始した。窓は手回し式でディスプレイオーディオも非搭載。別売りのキットで5人乗りSUVにも変身する。",
+      "fact": "米Slate Autoが約403万円からの電動ピックアップトラック「Slate Truck」の生産を開始した。窓は手回し式でディスプレイオーディオも非搭載。別売りのキットで5人乗りSUVにも変身する。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際",
+        "自動車"
+      ],
+      "minutes": 1,
+      "priority": 55,
+      "breaking": false,
+      "publishedAt": "2026-12-25T10:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "type": "専門メディア",
+          "url": "https://ascii.jp/elem/000/004/464/4464582?rss",
+          "publishedAt": "2026-12-25T10:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "米Slate Autoが約403万円からの電動ピックアップトラック「Slate Truck」の生産を開始した。窓は手回し式でディスプレイオーディオも非搭載。別売りのキットで5人乗りSUVにも変身する。",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -1588,7 +1251,7 @@
         "AI・IT"
       ],
       "minutes": 1,
-      "priority": 51,
+      "priority": 52,
       "breaking": false,
       "publishedAt": "2026-12-25T11:39:00.000Z",
       "duplicateCount": 2,
@@ -1612,6 +1275,372 @@
       "alternateTitles": []
     },
     {
+      "id": "news-256fd652a95e2f60",
+      "title": "KDDI、「INFOBAR ZERO」発売 通話・SMS特化の“ダムフォン”",
+      "summary": "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
+      "fact": "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 52,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:25:18.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "Impress Watch",
+          "type": "専門メディア",
+          "url": "https://www.watch.impress.co.jp/docs/news/2168154.html",
+          "publishedAt": "2026-12-25T08:25:18.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "KDDIは、通話やSMSなどのシンプルな機能に特化した携帯電話「INFOBAR ZERO」を12月25日に発売した。価格は32,780円。欧米の若い世代に注目されている“ダムフォン”スタイルで、今後は海外展開も検討する。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-ea493be23f3f244b",
+      "title": "アニメ「CLANNAD」、TBSで1月から再放送。地上波初のHDマスター版",
+      "summary": "TBSは、アニメ放送20周年を記念して「CLANNAD」全22話を、2027年1月14日深夜1時28分より再放送する。地上波では初となるHDマスター版で、毎週2話ずつ放送。",
+      "fact": "TBSは、アニメ放送20周年を記念して「CLANNAD」全22話を、2027年1月14日深夜1時28分より再放送する。地上波では初となるHDマスター版で、毎週2話ずつ放送。",
+      "background": "同じテーマを2つの配信元が報じています。見出しと公開概要を照合し、重なる事実を中心に整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT"
+      ],
+      "minutes": 1,
+      "priority": 52,
+      "breaking": false,
+      "publishedAt": "2026-12-25T03:21:04.000Z",
+      "duplicateCount": 2,
+      "sources": [
+        {
+          "name": "AV Watch",
+          "type": "専門メディア",
+          "url": "https://av.watch.impress.co.jp/docs/news/2168011.html",
+          "publishedAt": "2026-12-25T03:21:04.000Z"
+        },
+        {
+          "name": "GAME Watch",
+          "type": "専門メディア",
+          "url": "https://game.watch.impress.co.jp/docs/news/2167949.html",
+          "publishedAt": "2026-12-25T01:58:14.000Z"
+        }
+      ],
+      "confidence": 70,
+      "consensus": "複数ソース",
+      "keyPoints": [
+        "TBSは、アニメ放送20周年を記念して「CLANNAD」全22話を、2027年1月14日深夜1時28分より再放送する。地上波では初となるHDマスター版で、毎週2話ずつ放送。",
+        "2つの配信元が同じテーマを報じています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-21712232b7afc37d",
+      "title": "科捜研の職員2人が虚偽文書作成疑い さいたま地検が起訴猶予に",
+      "summary": "科捜研の職員2人が虚偽文書作成疑い さいたま地検が起訴猶予に",
+      "fact": "科捜研の職員2人が虚偽文書作成疑い さいたま地検が起訴猶予に",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 51,
+      "breaking": false,
+      "publishedAt": "2026-12-25T20:00:14.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/310/372000c",
+          "publishedAt": "2026-12-25T20:00:14.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "科捜研の職員2人が虚偽文書作成疑い さいたま地検が起訴猶予に",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-cbec3a3ade8d4db9",
+      "title": "2026年12月25日のヘッドラインニュース",
+      "summary": "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10億ドル(約1600億円)を突破しています。 続きを読む...",
+      "fact": "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10億ドル(約1600億円)を突破しています。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "科学・文化",
+      "tags": [
+        "科学・文化"
+      ],
+      "minutes": 1,
+      "priority": 50,
+      "breaking": false,
+      "publishedAt": "2026-12-25T10:05:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261225-headline",
+          "publishedAt": "2026-12-25T10:05:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "2026年12月18日(金)から大ヒット上映中の映画『アベンジャーズ／ドゥームズデイ』の日本国内の興行収入が20億円を突破しました。アベンジャーズらの前に史上最大の脅威ドクター・ドゥームが立ちはだかる本作は世界中で観客を集めており、日本では公開から7日で20億円を突破、全世界では公開から6日で10…",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-be927c8b926a8be1",
+      "title": "スマホで「麻雀ファイトガール」が遊べるように！ コナステ版制作決定アーケード版とデータ連動可能。コミケ109で最速試遊を実施",
+      "summary": "コナミアーケードゲームスは12月25日、コナステ版「麻雀ファイトガール」の制作が決定したことを発表した。合わせて、事前登録が開始されている。",
+      "fact": "コナミアーケードゲームスは12月25日、コナステ版「麻雀ファイトガール」の制作が決定したことを発表した。合わせて、事前登録が開始されている。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 49,
+      "breaking": false,
+      "publishedAt": "2026-12-25T10:51:48.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GAME Watch",
+          "type": "専門メディア",
+          "url": "https://game.watch.impress.co.jp/docs/news/2168290.html",
+          "publishedAt": "2026-12-25T10:51:48.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "コナミアーケードゲームスは12月25日、コナステ版「麻雀ファイトガール」の制作が決定したことを発表した。合わせて、事前登録が開始されている。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-190ce8f5301bd6a1",
+      "title": "ローマ教皇、「クリスマスの平和」の拡大を祈る ウクライナとロシアの停戦続く中",
+      "summary": "キリスト教カトリック教会の教皇レオ14世は24日、ヴァチカンの聖ペトロ大聖堂でクリスマス・イブのミサを執り行い、世界中に「クリスマスの平和」が訪れるよう祈った。",
+      "fact": "キリスト教カトリック教会の教皇レオ14世は24日、ヴァチカンの聖ペトロ大聖堂でクリスマス・イブのミサを執り行い、世界中に「クリスマスの平和」が訪れるよう祈った。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 49,
+      "breaking": false,
+      "publishedAt": "2026-12-25T06:29:34.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "BBC News Japan",
+          "type": "報道機関",
+          "url": "https://www.bbc.com/japanese/articles/cv6224kg3w0wo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T06:29:34.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "キリスト教カトリック教会の教皇レオ14世は24日、ヴァチカンの聖ペトロ大聖堂でクリスマス・イブのミサを執り行い、世界中に「クリスマスの平和」が訪れるよう祈った。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-60c03445ab3c09a0",
+      "title": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+      "summary": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+      "fact": "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "経済",
+      "tags": [
+        "経済"
+      ],
+      "minutes": 1,
+      "priority": 46,
+      "breaking": false,
+      "publishedAt": "2026-12-25T12:44:11.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVB83VWFVB8UEFT00JM.html",
+          "publishedAt": "2026-12-25T12:44:11.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "【随時更新】個人情報の漏洩の恐れ、公表した主な企業一覧",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-f0349d6aa1f0529b",
+      "title": "AIがでっち上げた参考文献が1年間で12万8000件以上も学術論文に入り込んだとの推計",
+      "summary": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 続きを読む...",
+      "fact": "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 46,
+      "breaking": false,
+      "publishedAt": "2026-12-25T09:30:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261225-ai-credit-citations",
+          "publishedAt": "2026-12-25T09:30:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "AIの普及に伴い、学術論文の執筆や参考文献の収集にAIを活用する研究者が増えています。そんな中、アメリカのコーネル大学などの研究チームが、2025年の1年間だけで主要な4つの学術論文データベースにAIがでっち上げたとみられる参考文献が12万8000件以上も入り込んでいたとの推計を発表しました。 続…",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-85aaa98ff1cf6ef5",
+      "title": "映画「Michael／マイケル」Prime Video独占配信開始",
+      "summary": "Prime Videoは、“キング・オブ・ポップ”ことマイケル・ジャクソンの伝説誕生の瞬間を描いた映画「Michael／マイケル」の独占配信を開始した。編集部で確認したところ、UHD、HDR10＋での配信。",
+      "fact": "Prime Videoは、“キング・オブ・ポップ”ことマイケル・ジャクソンの伝説誕生の瞬間を描いた映画「Michael／マイケル」の独占配信を開始した。編集部で確認したところ、UHD、HDR10＋での配信。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "科学・文化",
+      "tags": [
+        "科学・文化"
+      ],
+      "minutes": 1,
+      "priority": 46,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:30:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "AV Watch",
+          "type": "専門メディア",
+          "url": "https://av.watch.impress.co.jp/docs/news/2168155.html",
+          "publishedAt": "2026-12-25T08:30:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "Prime Videoは、“キング・オブ・ポップ”ことマイケル・ジャクソンの伝説誕生の瞬間を描いた映画「Michael／マイケル」の独占配信を開始した。編集部で確認したところ、UHD、HDR10＋での配信。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-27a3d8512a645e05",
+      "title": "「子どもと遊ぶテーブルホッケー」をライブ実況するシステムを構築した猛者が登場",
+      "summary": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。 続きを読む...",
+      "fact": "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT"
+      ],
+      "minutes": 1,
+      "priority": 43,
+      "breaking": false,
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261225-live-commentator-kids-table-hockey",
+          "publishedAt": "2026-12-25T13:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "起業家のサイモン・エドワードソン氏が、盤上に配置された人形を操作してパックを相手のゴールに入れる「テーブルホッケー」のライブ実況システムを構築しました。 続きを読む...",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
       "id": "news-22c22a039c9a3fb9",
       "title": "車の荷室を「2階建て」に！ DODの2人掛け折りたたみソファが1万3000円切り",
       "summary": "DODの2人掛け折りたたみソファ「グッドラックソファ」が、Amazonで参考価格14,960円から13％オフの12,992円で販売中。車内では収納棚として活用でき、座面の上下に荷物を置けるのが特徴だ。アルミ合金製のフレームを採用し、約5.5kgと片手で持ち運べるのも魅力。荷物が多くなりがちなキャンプにこそ持っていきたいソファだ。",
@@ -1625,7 +1654,7 @@
         "トピックス"
       ],
       "minutes": 1,
-      "priority": 49,
+      "priority": 43,
       "breaking": false,
       "publishedAt": "2026-12-25T12:30:00.000Z",
       "duplicateCount": 1,
@@ -1649,6 +1678,188 @@
       "alternateTitles": []
     },
     {
+      "id": "news-8ad2d270f40a22ef",
+      "title": "「国宝」初放送、「孤独のグルメ」大晦日SP、「VIVANT スペシャルエディション」など年末年始特番/配信情報",
+      "summary": "2026年も残りわずか。年末年始は、VIVANTの映画公開記念スペシャルエディションの放送や、大晦日の「第77回NHK紅白歌合戦」「孤独のグルメ2026大晦日スペシャル」、復活する「アメリカ横断ウルトラクイズ」、初放送となる映画「国宝」など、テレビも配信も話題作がそろう。12月25日から2027年1月4日までに楽しめる特番と配信を、放送局・サービスごとにまとめた。視聴や録画予約の参考にどうぞ。",
+      "fact": "2026年も残りわずか。年末年始は、VIVANTの映画公開記念スペシャルエディションの放送や、大晦日の「第77回NHK紅白歌合戦」「孤独のグルメ2026大晦日スペシャル」、復活する「アメリカ横断ウルトラクイズ」、初放送となる映画「国宝」など、テレビも配信も話題作がそろう。12月25日から2027年1月4日までに楽しめる特番と配信を、放送局・サービスごとにまとめた。視聴や録画予約の参考にどうぞ。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 2,
+      "priority": 42,
+      "breaking": false,
+      "publishedAt": "2026-12-25T07:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "AV Watch",
+          "type": "専門メディア",
+          "url": "https://av.watch.impress.co.jp/docs/topic/2167375.html",
+          "publishedAt": "2026-12-25T07:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "2026年も残りわずか。年末年始は、VIVANTの映画公開記念スペシャルエディションの放送や、大晦日の「第77回NHK紅白歌合戦」「孤独のグルメ2026大晦日スペシャル」、復活する「アメリカ横断ウルトラクイズ」、初放送となる映画「国宝」など、テレビも配信も話題作がそろう。12月25日から2027年…",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-c9d8963ac5d33bcb",
+      "title": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "summary": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "fact": "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 39,
+      "breaking": false,
+      "publishedAt": "2026-12-25T15:31:35.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDS0HKDVDSUTIL015M.html",
+          "publishedAt": "2026-12-25T15:31:35.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "自腹で医師の新生活準備か、カード使わせＷ杯も 人工関節販売の裏で",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-4f2d1990c38f5299",
+      "title": "名所や穴場に関するWikipediaを収集可能なカードに変換して実際にその場所へ歩いて行くことで開封できるウォーキングゲーム「Wikimile」",
+      "summary": "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知らなかったちょっとした穴場や歴史的な建造物などに出会えるゲームとなっています。 続きを読む...",
+      "fact": "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知らなかったちょっとした穴場や歴史的な建造物などに出会えるゲームとなっています。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 2,
+      "priority": 38,
+      "breaking": false,
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261225-wikimile",
+          "publishedAt": "2026-12-25T11:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知ら…",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-7f9ad9739e3cc500",
+      "title": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
+      "summary": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
+      "fact": "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 37,
+      "breaking": false,
+      "publishedAt": "2026-12-25T11:30:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDT3JQHVDTUHBI01SM.html",
+          "publishedAt": "2026-12-25T11:30:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "トルコ、ロシア製ミサイルシステムを放棄へ 米戦闘機調達に向け調整",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-69bb036ea2e1e9cb",
+      "title": "[ITmedia エンタープライズ] マイナポータル関連システムに不正アクセス、約30万人分漏えいか 中断した申請データなど",
+      "summary": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+      "fact": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT"
+      ],
+      "minutes": 1,
+      "priority": 37,
+      "breaking": false,
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "duplicateCount": 3,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "type": "専門メディア",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
+          "publishedAt": "2026-12-25T11:00:00.000Z"
+        }
+      ],
+      "confidence": 62,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 2,
+      "alternateTitles": [
+        "[ITmedia News] 「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も"
+      ]
+    },
+    {
       "id": "news-b49cb33bd6c8cb8f",
       "title": "伊丹空港“千里川土手”豊中つばさ公園、3月全面開園 飛行機を真下から見られる",
       "summary": "豊中市は、大阪国際空港(伊丹空港)南側の豊中つばさ公園「ma-zika」を、3月20日13時に全面開園する。飛行機撮影の聖地として知られる「千里川土手」の使用範囲も一部拡大し、公園から直接行き来できるようにする。",
@@ -1661,7 +1872,7 @@
         "国際"
       ],
       "minutes": 1,
-      "priority": 49,
+      "priority": 37,
       "breaking": false,
       "publishedAt": "2026-12-25T06:00:00.000Z",
       "duplicateCount": 1,
@@ -1697,7 +1908,7 @@
         "国際"
       ],
       "minutes": 1,
-      "priority": 49,
+      "priority": 37,
       "breaking": false,
       "publishedAt": "2026-12-25T04:28:31.000Z",
       "duplicateCount": 1,
@@ -1721,224 +1932,6 @@
       "alternateTitles": []
     },
     {
-      "id": "news-43431ddd8b1a9cd3",
-      "title": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
-      "summary": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
-      "fact": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 47,
-      "breaking": false,
-      "publishedAt": "2026-12-25T14:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT4FSMVDTUGTB00LM.html",
-          "publishedAt": "2026-12-25T14:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-4f2d1990c38f5299",
-      "title": "名所や穴場に関するWikipediaを収集可能なカードに変換して実際にその場所へ歩いて行くことで開封できるウォーキングゲーム「Wikimile」",
-      "summary": "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知らなかったちょっとした穴場や歴史的な建造物などに出会えるゲームとなっています。 続きを読む...",
-      "fact": "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知らなかったちょっとした穴場や歴史的な建造物などに出会えるゲームとなっています。 続きを読む...",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム"
-      ],
-      "minutes": 2,
-      "priority": 44,
-      "breaking": false,
-      "publishedAt": "2026-12-25T11:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-wikimile",
-          "publishedAt": "2026-12-25T11:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "ポケモンGOやPikmin Bloomのように、スマートフォンを持って実際に外を歩き回ることでプレイするウォーキングゲームが「Wikimile」です。実在の場所に関するWikipediaの記事を収集可能なカードとし、実際にその場所へ歩いて行くことで開封できるというゲームになっているため、自分の知ら…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-d6132efc16c54bf5",
-      "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
-      "summary": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
-      "fact": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "経済",
-      "tags": [
-        "経済"
-      ],
-      "minutes": 1,
-      "priority": 44,
-      "breaking": false,
-      "publishedAt": "2026-12-25T05:59:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-open-source-ai-organizing",
-          "publishedAt": "2026-12-25T05:59:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-05d681541660e3cd",
-      "title": "葬儀で自爆、少なくとも19人死亡 パキスタン",
-      "summary": "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
-      "fact": "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国際",
-      "tags": [
-        "国際"
-      ],
-      "minutes": 1,
-      "priority": 44,
-      "breaking": false,
-      "publishedAt": "2026-12-25T03:55:53.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "BBC News Japan",
-          "type": "報道機関",
-          "url": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo?at_medium=RSS&at_campaign=rss",
-          "publishedAt": "2026-12-25T03:55:53.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-0d10322072dce9cc",
-      "title": "小泉防衛相に重要情報届かず 陸自、警察捜査「そんたく」の背景",
-      "summary": "小泉防衛相に重要情報届かず 陸自、警察捜査「そんたく」の背景",
-      "fact": "小泉防衛相に重要情報届かず 陸自、警察捜査「そんたく」の背景",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 43,
-      "breaking": false,
-      "publishedAt": "2026-12-25T13:59:30.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/010/399000c",
-          "publishedAt": "2026-12-25T13:59:30.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "小泉防衛相に重要情報届かず 陸自、警察捜査「そんたく」の背景",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-69bb036ea2e1e9cb",
-      "title": "[ITmedia エンタープライズ] マイナポータル関連システムに不正アクセス、約30万人分漏えいか 中断した申請データなど",
-      "summary": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
-      "fact": "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
-      "tags": [
-        "AI・IT"
-      ],
-      "minutes": 1,
-      "priority": 43,
-      "breaking": false,
-      "publishedAt": "2026-12-25T11:00:00.000Z",
-      "duplicateCount": 3,
-      "sources": [
-        {
-          "name": "ITmedia",
-          "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news090.html",
-          "publishedAt": "2026-12-25T11:00:00.000Z"
-        }
-      ],
-      "confidence": 62,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "デジタル庁は、マイナポータルから利用する2つのシステムへの不正アクセスで、約30万人の個人情報が漏えいした可能性があると発表した。マイナンバーや口座番号も含まれる。どのようなデータが対象で、何が止まっているのか。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 2,
-      "alternateTitles": [
-        "[ITmedia News] 「マイナポータル」に不正アクセス、約30万人分の情報漏えいか 一部はマイナンバーや口座番号も"
-      ]
-    },
-    {
       "id": "news-6bed06aff605a468",
       "title": "AIとたった5分間会話するだけで参加者の約3割が誤った思い込みを捨てるとの研究結果、人間の専門家を装うとさらに効果的",
       "summary": "政治に関して誤った思い込みを持つ人々にAIチャットボットと5分間会話してもらったところ、参加者の約3割が考えを改めたという研究結果が科学誌のPNAS Nexusに掲載されました。さらに、AIとの会話であることを明かすよりも人間の専門家と会話していると思わせた方が説得の効果が高まることも判明しています。 続きを読む...",
@@ -1951,7 +1944,7 @@
         "科学・文化"
       ],
       "minutes": 1,
-      "priority": 43,
+      "priority": 36,
       "breaking": false,
       "publishedAt": "2026-12-25T08:56:00.000Z",
       "duplicateCount": 1,
@@ -1975,10 +1968,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-749c516be7c92106",
-      "title": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
-      "summary": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
-      "fact": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+      "id": "news-f0217e839eb9ccf9",
+      "title": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
+      "summary": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
+      "fact": "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -1987,22 +1980,96 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 40,
+      "priority": 35,
       "breaking": false,
-      "publishedAt": "2026-12-25T13:57:34.000Z",
+      "publishedAt": "2026-12-25T15:02:19.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "朝日新聞デジタル",
+          "name": "毎日新聞",
           "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT4HS2VDTUTQP02LM.html",
-          "publishedAt": "2026-12-25T13:57:34.000Z"
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/310/422000c",
+          "publishedAt": "2026-12-25T15:02:19.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+        "研修医7人の修了認定で不正 臨床研修病院の指定取り消し 東京",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-82d1ec04b8619377",
+      "title": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+      "summary": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+      "fact": "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 34,
+      "breaking": false,
+      "publishedAt": "2026-12-25T15:25:24.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDS0G9CVDSUTIL01QM.html",
+          "publishedAt": "2026-12-25T15:25:24.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "人工関節使う見返りに現金か 県立医大元教授、収賄罪で起訴",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-c30f401c5dd4f9da",
+      "title": "20万円以下でも「850Wの80PLUS GOLD認証電源」搭載のゲーミングPCがあるんです！",
+      "summary": "デスクトップPCの魅力のひとつは、購入後もパーツの交換や増設によってスペックアップを図れることだ。購入時点での性能だけでなく、将来的なアップグレードのしやすさにも着目してPCを選んでみてはいかがだろうか。",
+      "fact": "デスクトップPCの魅力のひとつは、購入後もパーツの交換や増設によってスペックアップを図れることだ。購入時点での性能だけでなく、将来的なアップグレードのしやすさにも着目してPCを選んでみてはいかがだろうか。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム",
+        "任天堂",
+        "ITC(STORM)（LinkSwit…"
+      ],
+      "minutes": 1,
+      "priority": 34,
+      "breaking": false,
+      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "type": "専門メディア",
+          "url": "https://ascii.jp/elem/000/004/462/4462992?rss",
+          "publishedAt": "2026-12-25T11:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "デスクトップPCの魅力のひとつは、購入後もパーツの交換や増設によってスペックアップを図れることだ。購入時点での性能だけでなく、将来的なアップグレードのしやすさにも着目してPCを選んでみてはいかがだろうか。",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2023,7 +2090,7 @@
         "ゲーム"
       ],
       "minutes": 1,
-      "priority": 40,
+      "priority": 34,
       "breaking": false,
       "publishedAt": "2026-12-25T09:21:09.000Z",
       "duplicateCount": 1,
@@ -2059,7 +2126,7 @@
         "AI・IT"
       ],
       "minutes": 1,
-      "priority": 39,
+      "priority": 33,
       "breaking": false,
       "publishedAt": "2026-12-25T11:00:00.000Z",
       "duplicateCount": 1,
@@ -2083,36 +2150,34 @@
       "alternateTitles": []
     },
     {
-      "id": "news-c30f401c5dd4f9da",
-      "title": "20万円以下でも「850Wの80PLUS GOLD認証電源」搭載のゲーミングPCがあるんです！",
-      "summary": "デスクトップPCの魅力のひとつは、購入後もパーツの交換や増設によってスペックアップを図れることだ。購入時点での性能だけでなく、将来的なアップグレードのしやすさにも着目してPCを選んでみてはいかがだろうか。",
-      "fact": "デスクトップPCの魅力のひとつは、購入後もパーツの交換や増設によってスペックアップを図れることだ。購入時点での性能だけでなく、将来的なアップグレードのしやすさにも着目してPCを選んでみてはいかがだろうか。",
+      "id": "news-d6132efc16c54bf5",
+      "title": "オープンソースAIを議会に認めさせ勢力を拡大しようと支持者らが集結中",
+      "summary": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
+      "fact": "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "importance": "企業活動や物価、家計、投資環境へ波及する可能性がある動きです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
+      "category": "経済",
       "tags": [
-        "ゲーム",
-        "任天堂",
-        "ITC(STORM)（LinkSwit…"
+        "経済"
       ],
       "minutes": 1,
-      "priority": 37,
+      "priority": 32,
       "breaking": false,
-      "publishedAt": "2026-12-25T11:00:00.000Z",
+      "publishedAt": "2026-12-25T05:59:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "ASCII.jp",
+          "name": "GIGAZINE",
           "type": "専門メディア",
-          "url": "https://ascii.jp/elem/000/004/462/4462992?rss",
-          "publishedAt": "2026-12-25T11:00:00.000Z"
+          "url": "https://gigazine.net/news/20261225-open-source-ai-organizing",
+          "publishedAt": "2026-12-25T05:59:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "デスクトップPCの魅力のひとつは、購入後もパーツの交換や増設によってスペックアップを図れることだ。購入時点での性能だけでなく、将来的なアップグレードのしやすさにも着目してPCを選んでみてはいかがだろうか。",
+        "企業によるプロプライエタリ(独占的)なAIの陰に隠れがちなオープンソースのAIについて、支持派を組織するための運動が行われていることが報じられました。 続きを読む...",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2121,10 +2186,46 @@
       "alternateTitles": []
     },
     {
-      "id": "news-6a23d6b6e12055cb",
-      "title": "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
-      "summary": "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
-      "fact": "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
+      "id": "news-05d681541660e3cd",
+      "title": "葬儀で自爆、少なくとも19人死亡 パキスタン",
+      "summary": "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
+      "fact": "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "外交、安全保障、経済など複数分野へ影響が広がる可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国際",
+      "tags": [
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 32,
+      "breaking": false,
+      "publishedAt": "2026-12-25T03:55:53.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "BBC News Japan",
+          "type": "報道機関",
+          "url": "https://www.bbc.com/japanese/articles/c6kggr90yd0zo?at_medium=RSS&at_campaign=rss",
+          "publishedAt": "2026-12-25T03:55:53.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "パキスタン北西部で24日、葬儀の最中に自爆とみられる爆発があり、少なくとも19人が死亡、50人以上が負傷した。当局が発表した。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-d49d01e5680f608e",
+      "title": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
+      "summary": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
+      "fact": "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -2133,28 +2234,31 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 36,
+      "priority": 30,
       "breaking": false,
-      "publishedAt": "2026-12-25T13:51:28.000Z",
-      "duplicateCount": 1,
+      "publishedAt": "2026-12-25T14:24:50.000Z",
+      "duplicateCount": 3,
       "sources": [
         {
           "name": "毎日新聞",
           "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/448000c",
-          "publishedAt": "2026-12-25T13:51:28.000Z"
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/458000c",
+          "publishedAt": "2026-12-25T14:24:50.000Z"
         }
       ],
-      "confidence": 57,
+      "confidence": 62,
       "consensus": "単独報道",
       "keyPoints": [
-        "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
+        "リンクサイド:山本草太、4回転2本に挑戦「やりきれたな」 全日本フィギュア",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
       "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
+      "semanticClusterSize": 3,
+      "alternateTitles": [
+        "リンクサイド:友野一希は5位 「幸せな2分40秒でした」 全日本フィギュア",
+        "リンクサイド:2位の中田璃士「初めてこんなに集中した」 全日本フィギュア"
+      ]
     },
     {
       "id": "news-c1f719611ebf6cc9",
@@ -2170,7 +2274,7 @@
         "Microsoft"
       ],
       "minutes": 1,
-      "priority": 34,
+      "priority": 28,
       "breaking": false,
       "publishedAt": "2026-12-25T10:00:00.000Z",
       "duplicateCount": 1,
@@ -2186,296 +2290,6 @@
       "consensus": "単独報道",
       "keyPoints": [
         "2026年に購入したガジェットの中から、2027年も使い続けたいお気に入りを4つ選びました。XRグラス「XREAL AURA」やWindows用のトラックパッド、Meta Quest 3用のヘッドストラップ、スマートグラスに貼り付ける近視用レンズを紹介します。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-5706e48d63d82c20",
-      "title": "福島県警巡査長自死 パワハラした上司を処分 漢字ドリル渡す",
-      "summary": "福島県警巡査長自死 パワハラした上司を処分 漢字ドリル渡す",
-      "fact": "福島県警巡査長自死 パワハラした上司を処分 漢字ドリル渡す",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 32,
-      "breaking": false,
-      "publishedAt": "2026-12-25T13:50:42.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/040/390000c",
-          "publishedAt": "2026-12-25T13:50:42.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "福島県警巡査長自死 パワハラした上司を処分 漢字ドリル渡す",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-ad9c5001013b2ade",
-      "title": "日本語特化のAIモデル「GPT-OSS Swallow 20B RL v0.2」が登場、gpt-oss-20bベースでツール使用能力やエージェント性能を強化",
-      "summary": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
-      "fact": "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "研究、健康、文化活動や今後の製品・サービスにつながる可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "科学・文化",
-      "tags": [
-        "科学・文化"
-      ],
-      "minutes": 1,
-      "priority": 32,
-      "breaking": false,
-      "publishedAt": "2026-12-25T06:30:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GIGAZINE",
-          "type": "専門メディア",
-          "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai",
-          "publishedAt": "2026-12-25T06:30:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "東京科学大学情報理工学院の岡崎研究室と横田研究室、国立研究開発法人産業技術総合研究所(産総研：AIST)の研究チームが、日本語能力と思考力を強化した推論型大規模言語モデル「GPT-OSS Swallow v0.2」を2026年12月24日にリリースしました。 続きを読む...",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-8db6e97999ffac2c",
-      "title": "[ITmedia Mobile] 「iPhone Air」再びセール 256GBモデルが21％オフの14万9800円に",
-      "summary": "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
-      "fact": "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
-      "tags": [
-        "AI・IT",
-        "Apple"
-      ],
-      "minutes": 1,
-      "priority": 30,
-      "breaking": false,
-      "publishedAt": "2026-12-25T09:51:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ITmedia",
-          "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news100.html",
-          "publishedAt": "2026-12-25T09:51:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-f2a10ed65e05edbf",
-      "title": "『ウマ娘』ようやくサービス再開も「アップデートできない」 古いAndroidスマホは要注意",
-      "summary": "12月23日にサービスを再開した『ウマ娘 プリティーダービー』。Android 11以下の端末でアプリを更新できないとの声が上がっている。OSの更新可否や、ゲームデータを引き継ぐ際の注意点を紹介する。",
-      "fact": "12月23日にサービスを再開した『ウマ娘 プリティーダービー』。Android 11以下の端末でアプリを更新できないとの声が上がっている。OSの更新可否や、ゲームデータを引き継ぐ際の注意点を紹介する。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム",
-        "トピックス"
-      ],
-      "minutes": 1,
-      "priority": 29,
-      "breaking": false,
-      "publishedAt": "2026-12-25T10:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ASCII.jp",
-          "type": "専門メディア",
-          "url": "https://ascii.jp/elem/000/004/464/4464585?rss",
-          "publishedAt": "2026-12-25T10:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "12月23日にサービスを再開した『ウマ娘 プリティーダービー』。Android 11以下の端末でアプリを更新できないとの声が上がっている。OSの更新可否や、ゲームデータを引き継ぐ際の注意点を紹介する。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-7319003cccb7237d",
-      "title": "時代を感じるWebページはどこか怪しい。「パラノマサイト」のARG「FILE444 あわいの侵霊カメラ」が配信開始なんと無料！ 「第四境界」とのコラボコンテンツ",
-      "summary": "スクウェア・エニックスは、Webコンテンツ「パラノマサイト FILE444 あわいの侵霊カメラ」の配信を本日12月25日に開始した。価格は無料。",
-      "fact": "スクウェア・エニックスは、Webコンテンツ「パラノマサイト FILE444 あわいの侵霊カメラ」の配信を本日12月25日に開始した。価格は無料。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム"
-      ],
-      "minutes": 1,
-      "priority": 29,
-      "breaking": false,
-      "publishedAt": "2026-12-25T08:47:07.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "GAME Watch",
-          "type": "専門メディア",
-          "url": "https://game.watch.impress.co.jp/docs/news/2168229.html",
-          "publishedAt": "2026-12-25T08:47:07.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "スクウェア・エニックスは、Webコンテンツ「パラノマサイト FILE444 あわいの侵霊カメラ」の配信を本日12月25日に開始した。価格は無料。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-223981a1e80b8ba3",
-      "title": "[ITmedia PC USER] Keychron初のハプティックゲーミングマウス「G24 HE Haptic」が日本上陸 「ギズマート」で国内先行販売",
-      "summary": "メディアジーンが、磁気センサーとハプティックフィードバックを備えたKeychronのゲーミングマウス「Keychron G24 HE Haptic」を2027年1月4日から先行販売する。通常価格は1万8980円だ。",
-      "fact": "メディアジーンが、磁気センサーとハプティックフィードバックを備えたKeychronのゲーミングマウス「Keychron G24 HE Haptic」を2027年1月4日から先行販売する。通常価格は1万8980円だ。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム"
-      ],
-      "minutes": 1,
-      "priority": 28,
-      "breaking": false,
-      "publishedAt": "2026-12-25T08:45:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ITmedia",
-          "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news091.html",
-          "publishedAt": "2026-12-25T08:45:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "メディアジーンが、磁気センサーとハプティックフィードバックを備えたKeychronのゲーミングマウス「Keychron G24 HE Haptic」を2027年1月4日から先行販売する。通常価格は1万8980円だ。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-bf8686f920058a22",
-      "title": "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
-      "summary": "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
-      "fact": "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 27,
-      "breaking": false,
-      "publishedAt": "2026-12-25T13:44:39.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/444000c",
-          "publishedAt": "2026-12-25T13:44:39.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-68e0339102c06a0b",
-      "title": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
-      "summary": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
-      "fact": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 27,
-      "breaking": false,
-      "publishedAt": "2026-12-25T13:41:46.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDK1SPKVDKUQIP05LM.html",
-          "publishedAt": "2026-12-25T13:41:46.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2521,70 +2335,34 @@
       "alternateTitles": []
     },
     {
-      "id": "news-f82beb456d03e987",
-      "title": "志摩スペイン村、「葬送のフリーレン」コラボを2027年2月13日より開催園内を巡る周遊イベントやコラボメニュー、グッズなどが登場",
-      "summary": "三重県志摩市にあるテーマパーク「志摩スペイン村」は、2027年2月13日よりコラボイベント「葬送のフリーレン 旅するフリーレンたち in 志摩スペイン村」を開催する。期間は2027年5月5日まで。",
-      "fact": "三重県志摩市にあるテーマパーク「志摩スペイン村」は、2027年2月13日よりコラボイベント「葬送のフリーレン 旅するフリーレンたち in 志摩スペイン村」を開催する。期間は2027年5月5日まで。",
+      "id": "news-4ec0044010bb4da5",
+      "title": "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
+      "summary": "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
+      "fact": "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
+      "category": "国内",
       "tags": [
-        "ゲーム"
+        "国内"
       ],
       "minutes": 1,
-      "priority": 25,
+      "priority": 26,
       "breaking": false,
-      "publishedAt": "2026-12-25T08:20:12.000Z",
+      "publishedAt": "2026-12-25T14:13:19.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "GAME Watch",
-          "type": "専門メディア",
-          "url": "https://game.watch.impress.co.jp/docs/news/2168215.html",
-          "publishedAt": "2026-12-25T08:20:12.000Z"
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/454000c",
+          "publishedAt": "2026-12-25T14:13:19.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "三重県志摩市にあるテーマパーク「志摩スペイン村」は、2027年2月13日よりコラボイベント「葬送のフリーレン 旅するフリーレンたち in 志摩スペイン村」を開催する。期間は2027年5月5日まで。",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-c73943d539f32324",
-      "title": "マウスが初売り開催、1月2日から。ゲーミングPCやデバイスなどが特価",
-      "summary": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
-      "fact": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
-      "tags": [
-        "ゲーム"
-      ],
-      "minutes": 1,
-      "priority": 24,
-      "breaking": false,
-      "publishedAt": "2026-12-25T08:12:33.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "PC Watch",
-          "type": "専門メディア",
-          "url": "https://pc.watch.impress.co.jp/docs/news/2168109.html",
-          "publishedAt": "2026-12-25T08:12:33.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
+        "フューチャー首位の東京羽田が秋田に快勝 バスケWリーグ",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2630,34 +2408,35 @@
       "alternateTitles": []
     },
     {
-      "id": "news-7b49eb50d172ca1b",
-      "title": "香川県高松市に「GiGOクレーンゲームオアシス イオンモール高松」が本日グランドオープン",
-      "summary": "GENDA GiGO Entertainmentは、「GiGOクレーンゲームオアシス イオンモール高松」を本日12月25日にグランドオープンした。",
-      "fact": "GENDA GiGO Entertainmentは、「GiGOクレーンゲームオアシス イオンモール高松」を本日12月25日にグランドオープンした。",
+      "id": "news-f2a10ed65e05edbf",
+      "title": "『ウマ娘』ようやくサービス再開も「アップデートできない」 古いAndroidスマホは要注意",
+      "summary": "12月23日にサービスを再開した『ウマ娘 プリティーダービー』。Android 11以下の端末でアプリを更新できないとの声が上がっている。OSの更新可否や、ゲームデータを引き継ぐ際の注意点を紹介する。",
+      "fact": "12月23日にサービスを再開した『ウマ娘 プリティーダービー』。Android 11以下の端末でアプリを更新できないとの声が上がっている。OSの更新可否や、ゲームデータを引き継ぐ際の注意点を紹介する。",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
       "category": "ゲーム",
       "tags": [
-        "ゲーム"
+        "ゲーム",
+        "トピックス"
       ],
       "minutes": 1,
-      "priority": 21,
+      "priority": 23,
       "breaking": false,
-      "publishedAt": "2026-12-25T08:19:04.000Z",
+      "publishedAt": "2026-12-25T10:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "GAME Watch",
+          "name": "ASCII.jp",
           "type": "専門メディア",
-          "url": "https://game.watch.impress.co.jp/docs/news/2168213.html",
-          "publishedAt": "2026-12-25T08:19:04.000Z"
+          "url": "https://ascii.jp/elem/000/004/464/4464585?rss",
+          "publishedAt": "2026-12-25T10:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "GENDA GiGO Entertainmentは、「GiGOクレーンゲームオアシス イオンモール高松」を本日12月25日にグランドオープンした。",
+        "12月23日にサービスを再開した『ウマ娘 プリティーダービー』。Android 11以下の端末でアプリを更新できないとの声が上がっている。OSの更新可否や、ゲームデータを引き継ぐ際の注意点を紹介する。",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2666,10 +2445,82 @@
       "alternateTitles": []
     },
     {
-      "id": "news-079a7fafff9a0224",
-      "title": "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
-      "summary": "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
-      "fact": "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
+      "id": "news-7319003cccb7237d",
+      "title": "時代を感じるWebページはどこか怪しい。「パラノマサイト」のARG「FILE444 あわいの侵霊カメラ」が配信開始なんと無料！ 「第四境界」とのコラボコンテンツ",
+      "summary": "スクウェア・エニックスは、Webコンテンツ「パラノマサイト FILE444 あわいの侵霊カメラ」の配信を本日12月25日に開始した。価格は無料。",
+      "fact": "スクウェア・エニックスは、Webコンテンツ「パラノマサイト FILE444 あわいの侵霊カメラ」の配信を本日12月25日に開始した。価格は無料。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 23,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:47:07.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GAME Watch",
+          "type": "専門メディア",
+          "url": "https://game.watch.impress.co.jp/docs/news/2168229.html",
+          "publishedAt": "2026-12-25T08:47:07.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "スクウェア・エニックスは、Webコンテンツ「パラノマサイト FILE444 あわいの侵霊カメラ」の配信を本日12月25日に開始した。価格は無料。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-223981a1e80b8ba3",
+      "title": "[ITmedia PC USER] Keychron初のハプティックゲーミングマウス「G24 HE Haptic」が日本上陸 「ギズマート」で国内先行販売",
+      "summary": "メディアジーンが、磁気センサーとハプティックフィードバックを備えたKeychronのゲーミングマウス「Keychron G24 HE Haptic」を2027年1月4日から先行販売する。通常価格は1万8980円だ。",
+      "fact": "メディアジーンが、磁気センサーとハプティックフィードバックを備えたKeychronのゲーミングマウス「Keychron G24 HE Haptic」を2027年1月4日から先行販売する。通常価格は1万8980円だ。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 22,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:45:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "type": "専門メディア",
+          "url": "https://www.itmedia.co.jp/pcuser/articles/2612/25/news091.html",
+          "publishedAt": "2026-12-25T08:45:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "メディアジーンが、磁気センサーとハプティックフィードバックを備えたKeychronのゲーミングマウス「Keychron G24 HE Haptic」を2027年1月4日から先行販売する。通常価格は1万8980円だ。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-bb9e29ea2ad8f11a",
+      "title": "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
+      "summary": "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
+      "fact": "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -2680,20 +2531,58 @@
       "minutes": 1,
       "priority": 20,
       "breaking": false,
-      "publishedAt": "2026-12-25T13:35:52.000Z",
-      "duplicateCount": 1,
+      "publishedAt": "2026-12-25T14:01:40.000Z",
+      "duplicateCount": 2,
       "sources": [
         {
           "name": "毎日新聞",
           "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/424000c",
-          "publishedAt": "2026-12-25T13:35:52.000Z"
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/451000c",
+          "publishedAt": "2026-12-25T14:01:40.000Z"
+        }
+      ],
+      "confidence": 59,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "三浦佳生、世界王者に学んだ進化と余裕 全日本フィギュアSP",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 2,
+      "alternateTitles": [
+        "首位発進の三浦佳生「久々にゾクゾクした」 全日本フィギュア"
+      ]
+    },
+    {
+      "id": "news-f82beb456d03e987",
+      "title": "志摩スペイン村、「葬送のフリーレン」コラボを2027年2月13日より開催園内を巡る周遊イベントやコラボメニュー、グッズなどが登場",
+      "summary": "三重県志摩市にあるテーマパーク「志摩スペイン村」は、2027年2月13日よりコラボイベント「葬送のフリーレン 旅するフリーレンたち in 志摩スペイン村」を開催する。期間は2027年5月5日まで。",
+      "fact": "三重県志摩市にあるテーマパーク「志摩スペイン村」は、2027年2月13日よりコラボイベント「葬送のフリーレン 旅するフリーレンたち in 志摩スペイン村」を開催する。期間は2027年5月5日まで。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 19,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:20:12.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GAME Watch",
+          "type": "専門メディア",
+          "url": "https://game.watch.impress.co.jp/docs/news/2168215.html",
+          "publishedAt": "2026-12-25T08:20:12.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
+        "三重県志摩市にあるテーマパーク「志摩スペイン村」は、2027年2月13日よりコラボイベント「葬送のフリーレン 旅するフリーレンたち in 志摩スペイン村」を開催する。期間は2027年5月5日まで。",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2715,7 +2604,7 @@
         "トピックス"
       ],
       "minutes": 1,
-      "priority": 19,
+      "priority": 18,
       "breaking": false,
       "publishedAt": "2026-12-25T11:00:00.000Z",
       "duplicateCount": 1,
@@ -2739,10 +2628,10 @@
       "alternateTitles": []
     },
     {
-      "id": "news-47039d079df444bc",
-      "title": "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
-      "summary": "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
-      "fact": "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
+      "id": "news-7536212b2033d779",
+      "title": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
+      "summary": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
+      "fact": "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
       "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
@@ -2753,20 +2642,20 @@
       "minutes": 1,
       "priority": 17,
       "breaking": false,
-      "publishedAt": "2026-12-25T12:52:17.000Z",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
           "name": "朝日新聞デジタル",
           "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT44F9VDTPTIL01FM.html",
-          "publishedAt": "2026-12-25T12:52:17.000Z"
+          "url": "http://www.asahi.com/articles/ASVDT4G6QVDTPIHB001M.html",
+          "publishedAt": "2026-12-25T14:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
+        "カリウム剤を過剰投与、70代女性患者が死亡 兵庫・姫路の県立病院",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2775,34 +2664,70 @@
       "alternateTitles": []
     },
     {
-      "id": "news-6aa90548168bbb21",
-      "title": "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
-      "summary": "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
-      "fact": "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
+      "id": "news-c73943d539f32324",
+      "title": "マウスが初売り開催、1月2日から。ゲーミングPCやデバイスなどが特価",
+      "summary": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
+      "fact": "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
+      "category": "ゲーム",
       "tags": [
-        "国内"
+        "ゲーム"
       ],
       "minutes": 1,
-      "priority": 15,
+      "priority": 17,
       "breaking": false,
-      "publishedAt": "2026-12-25T12:54:50.000Z",
+      "publishedAt": "2026-12-25T08:12:33.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/428000c",
-          "publishedAt": "2026-12-25T12:54:50.000Z"
+          "name": "PC Watch",
+          "type": "専門メディア",
+          "url": "https://pc.watch.impress.co.jp/docs/news/2168109.html",
+          "publishedAt": "2026-12-25T08:12:33.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
+        "マウスコンピューターは、直販店のダイレクトショップやG-Tune:Garageにて、2027年の初売りを1月2日から1月21日にかけて開催する。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-7b49eb50d172ca1b",
+      "title": "香川県高松市に「GiGOクレーンゲームオアシス イオンモール高松」が本日グランドオープン",
+      "summary": "GENDA GiGO Entertainmentは、「GiGOクレーンゲームオアシス イオンモール高松」を本日12月25日にグランドオープンした。",
+      "fact": "GENDA GiGO Entertainmentは、「GiGOクレーンゲームオアシス イオンモール高松」を本日12月25日にグランドオープンした。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 15,
+      "breaking": false,
+      "publishedAt": "2026-12-25T08:19:04.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GAME Watch",
+          "type": "専門メディア",
+          "url": "https://game.watch.impress.co.jp/docs/news/2168213.html",
+          "publishedAt": "2026-12-25T08:19:04.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "GENDA GiGO Entertainmentは、「GiGOクレーンゲームオアシス イオンモール高松」を本日12月25日にグランドオープンした。",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2824,7 +2749,7 @@
         "トピックス"
       ],
       "minutes": 1,
-      "priority": 15,
+      "priority": 14,
       "breaking": false,
       "publishedAt": "2026-12-25T11:00:00.000Z",
       "duplicateCount": 1,
@@ -2848,36 +2773,34 @@
       "alternateTitles": []
     },
     {
-      "id": "news-ded7ed118a96fe6c",
-      "title": "任天堂「新春セール」12月28日より開催 「桃鉄」「ONE PIECE」「トルネコ」などが買い時に",
-      "summary": "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
-      "fact": "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
+      "id": "news-b75facea833b537a",
+      "title": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
+      "summary": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
+      "fact": "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
+      "category": "国内",
       "tags": [
-        "ゲーム",
-        "任天堂",
-        "家庭用ゲーム"
+        "国内"
       ],
       "minutes": 1,
       "priority": 13,
       "breaking": false,
-      "publishedAt": "2026-12-25T09:15:00.000Z",
+      "publishedAt": "2026-12-25T14:00:00.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "ASCII.jp",
-          "type": "専門メディア",
-          "url": "https://ascii.jp/elem/000/004/464/4464340?rss",
-          "publishedAt": "2026-12-25T09:15:00.000Z"
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDT4H3XVDTPIHB00ZM.html",
+          "publishedAt": "2026-12-25T14:00:00.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
+        "「女性はパトカー乗務の適性ない」と発言、元署長を訓戒 本人は否定",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -2923,6 +2846,226 @@
       "alternateTitles": []
     },
     {
+      "id": "news-43431ddd8b1a9cd3",
+      "title": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
+      "summary": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
+      "fact": "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 9,
+      "breaking": false,
+      "publishedAt": "2026-12-25T14:00:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDT4FSMVDTUGTB00LM.html",
+          "publishedAt": "2026-12-25T14:00:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "福島県警本部長「重く受け止め」 自殺した巡査長へのパワハラ問題",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-ded7ed118a96fe6c",
+      "title": "任天堂「新春セール」12月28日より開催 「桃鉄」「ONE PIECE」「トルネコ」などが買い時に",
+      "summary": "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
+      "fact": "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム",
+        "任天堂",
+        "家庭用ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 7,
+      "breaking": false,
+      "publishedAt": "2026-12-25T09:15:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "type": "専門メディア",
+          "url": "https://ascii.jp/elem/000/004/464/4464340?rss",
+          "publishedAt": "2026-12-25T09:15:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "任天堂は12月28日から「ニンテンドーeショップ 新春セール」を開催すると発表。Nintendo Switch 2／Nintendo Switch用ソフトが多数お買い得価格となっている。期間は2027年1月11日まで。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-8db6e97999ffac2c",
+      "title": "[ITmedia Mobile] 「iPhone Air」再びセール 256GBモデルが21％オフの14万9800円に",
+      "summary": "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
+      "fact": "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT",
+        "Apple"
+      ],
+      "minutes": 1,
+      "priority": 6,
+      "breaking": false,
+      "publishedAt": "2026-12-25T09:51:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ITmedia",
+          "type": "専門メディア",
+          "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news100.html",
+          "publishedAt": "2026-12-25T09:51:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "厚さ5.6mmの薄型軽量ボディーにA19 Proチップを搭載した「iPhone Air（256GB）」が、Amazon.co.jpのタイムセールで21％オフの14万9800円となっている。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-749c516be7c92106",
+      "title": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+      "summary": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+      "fact": "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 5,
+      "breaking": false,
+      "publishedAt": "2026-12-25T13:57:34.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDT4HS2VDTUTQP02LM.html",
+          "publishedAt": "2026-12-25T13:57:34.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "三浦佳生、SPトップ 「いったんケーキを」自然体で苦手大阪克服へ",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-6a23d6b6e12055cb",
+      "title": "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
+      "summary": "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
+      "fact": "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 4,
+      "breaking": false,
+      "publishedAt": "2026-12-25T13:51:28.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/448000c",
+          "publishedAt": "2026-12-25T13:51:28.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "佐藤駿「出場して良かった」 失意から笑顔へ 全日本フィギュア",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-d1a050e16aba8e69",
+      "title": "ファーウェイの血圧計内蔵のスマートウォッチ、クラウドファンディングで1億円を突破！",
+      "summary": "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から5日間で総額1億円に達したことを発表した。",
+      "fact": "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から5日間で総額1億円に達したことを発表した。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT",
+        "ファーウェイ通信"
+      ],
+      "minutes": 1,
+      "priority": 4,
+      "breaking": false,
+      "publishedAt": "2026-12-25T10:50:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "ASCII.jp",
+          "type": "専門メディア",
+          "url": "https://ascii.jp/elem/000/004/464/4464602?rss",
+          "publishedAt": "2026-12-25T10:50:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から5日間で総額1億円に達したことを発表した。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
       "id": "news-a341044bc9f70360",
       "title": "[ITmedia PC USER] ASUSがROGブランド20周年記念のフルタワーゲーミングPC「ROG G1000 Edition 20」を発表 220万円を想定",
       "summary": "ASUS JAPANは、ROG設立20周年デザインのフルタワーゲーミングデスクトップPC「ROG G1000 Edition 20」を発売する。Ryzen 9 9950X3D2とGeForce RTX 5090を搭載し、希望小売価格は220万円だ。",
@@ -2935,7 +3078,7 @@
         "ゲーム"
       ],
       "minutes": 1,
-      "priority": 10,
+      "priority": 4,
       "breaking": false,
       "publishedAt": "2026-12-25T07:40:00.000Z",
       "duplicateCount": 1,
@@ -2971,7 +3114,7 @@
         "ゲーム"
       ],
       "minutes": 1,
-      "priority": 10,
+      "priority": 3,
       "breaking": false,
       "publishedAt": "2026-12-25T07:27:06.000Z",
       "duplicateCount": 1,
@@ -2995,42 +3138,6 @@
       "alternateTitles": []
     },
     {
-      "id": "news-9cc338f21cad0ea5",
-      "title": "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
-      "summary": "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
-      "fact": "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 8,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:50:58.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/426000c",
-          "publishedAt": "2026-12-25T12:50:58.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
       "id": "news-a437182abce218fe",
       "title": "[ITmedia PC USER] 視野角70度で“空中マルチ画面”を実現 約23万円の「XREAL AURA」を約2週間試して分かった開放感ともどかしさ",
       "summary": "XREALの「XREAL AURA」は、スマートフォンなしで使えるサングラス型の「Android XR」搭載デバイスだ。視野角70度の画面に複数のアプリを並べる開放感と、空中操作や文字入力の課題を約2週間の試用から探る。",
@@ -3043,7 +3150,7 @@
         "AI・IT"
       ],
       "minutes": 1,
-      "priority": 8,
+      "priority": 2,
       "breaking": false,
       "publishedAt": "2026-12-25T09:10:00.000Z",
       "duplicateCount": 1,
@@ -3067,35 +3174,34 @@
       "alternateTitles": []
     },
     {
-      "id": "news-d1a050e16aba8e69",
-      "title": "ファーウェイの血圧計内蔵のスマートウォッチ、クラウドファンディングで1億円を突破！",
-      "summary": "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から5日間で総額1億円に達したことを発表した。",
-      "fact": "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から5日間で総額1億円に達したことを発表した。",
+      "id": "news-bf8686f920058a22",
+      "title": "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
+      "summary": "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
+      "fact": "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
+      "category": "国内",
       "tags": [
-        "AI・IT",
-        "ファーウェイ通信"
+        "国内"
       ],
       "minutes": 1,
-      "priority": 5,
+      "priority": 0,
       "breaking": false,
-      "publishedAt": "2026-12-25T10:50:00.000Z",
+      "publishedAt": "2026-12-25T13:44:39.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "ASCII.jp",
-          "type": "専門メディア",
-          "url": "https://ascii.jp/elem/000/004/464/4464602?rss",
-          "publishedAt": "2026-12-25T10:50:00.000Z"
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/444000c",
+          "publishedAt": "2026-12-25T13:44:39.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "ファーウェイ・ジャパンは、「Makuake」で支援募集を開始した血圧計を内蔵するスマートウォッチ「HUAWEI WATCH D3 ウェアラブル血圧計」について、プロジェクト開始から1時間で255台、支援額が1500万円を突破。さらに開始から5日間で総額1億円に達したことを発表した。",
+        "SP100点ジャストの中田璃士 シャットアウト効果で初V狙う",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -3104,34 +3210,178 @@
       "alternateTitles": []
     },
     {
-      "id": "news-52a43b9c0e2529cd",
-      "title": "【アークナイツ：エンドフィールド】ロドス・アイランド号に帰還した管理人を待ち受ける壮絶なストーリーと新たな戦い！ Ver.2.0先行プレイレポ新キャラのワルファリン＆ナンチーも先行体験！",
-      "summary": "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
-      "fact": "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
+      "id": "news-68e0339102c06a0b",
+      "title": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
+      "summary": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
+      "fact": "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
       "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
       "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "ゲーム",
+      "category": "国内",
       "tags": [
-        "ゲーム"
+        "国内"
       ],
       "minutes": 1,
-      "priority": 5,
+      "priority": 0,
       "breaking": false,
-      "publishedAt": "2026-12-25T06:31:27.000Z",
+      "publishedAt": "2026-12-25T13:41:46.000Z",
       "duplicateCount": 1,
       "sources": [
         {
-          "name": "GAME Watch",
-          "type": "専門メディア",
-          "url": "https://game.watch.impress.co.jp/docs/preview/2167174.html",
-          "publishedAt": "2026-12-25T06:31:27.000Z"
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDK1SPKVDKUQIP05LM.html",
+          "publishedAt": "2026-12-25T13:41:46.000Z"
         }
       ],
       "confidence": 57,
       "consensus": "単独報道",
       "keyPoints": [
-        "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
+        "時系列で追う私的「訓練」事件 防衛省・自衛隊の報告や説明の変化は",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-079a7fafff9a0224",
+      "title": "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
+      "summary": "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
+      "fact": "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 0,
+      "breaking": false,
+      "publishedAt": "2026-12-25T13:35:52.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/424000c",
+          "publishedAt": "2026-12-25T13:35:52.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "リンクサイド:大島光翔 リンクメートの佐藤駿へ「生きてりゃそんなこと…」",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-6aa90548168bbb21",
+      "title": "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
+      "summary": "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
+      "fact": "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 0,
+      "breaking": false,
+      "publishedAt": "2026-12-25T12:54:50.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/428000c",
+          "publishedAt": "2026-12-25T12:54:50.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "蛯原大弥、フリー進出ならず 全日本選手権の直前にアクシデント",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-47039d079df444bc",
+      "title": "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
+      "summary": "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
+      "fact": "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 0,
+      "breaking": false,
+      "publishedAt": "2026-12-25T12:52:17.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "朝日新聞デジタル",
+          "type": "報道機関",
+          "url": "http://www.asahi.com/articles/ASVDT44F9VDTPTIL01FM.html",
+          "publishedAt": "2026-12-25T12:52:17.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "ラッコやアザラシに「クリスマスケーキ」をプレゼント 大阪・海遊館",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-9cc338f21cad0ea5",
+      "title": "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
+      "summary": "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
+      "fact": "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "国内",
+      "tags": [
+        "国内"
+      ],
+      "minutes": 1,
+      "priority": 0,
+      "breaking": false,
+      "publishedAt": "2026-12-25T12:50:58.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "毎日新聞",
+          "type": "報道機関",
+          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/426000c",
+          "publishedAt": "2026-12-25T12:50:58.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "リンクサイド:佐藤駿、心境変化の最大の理由は「ファンからのメッセージ」",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -3152,7 +3402,7 @@
         "国内"
       ],
       "minutes": 1,
-      "priority": 4,
+      "priority": 0,
       "breaking": false,
       "publishedAt": "2026-12-25T12:37:12.000Z",
       "duplicateCount": 1,
@@ -3168,259 +3418,6 @@
       "consensus": "単独報道",
       "keyPoints": [
         "ホンダが日産に少額出資へ、数%前後か 日産もホンダ合弁に出資検討",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-990aa5ef9c1a54c3",
-      "title": "小泉氏は「積極的に情報得ず」特別防衛監察が初期報告 陸尉死亡",
-      "summary": "小泉氏は「積極的に情報得ず」特別防衛監察が初期報告 陸尉死亡",
-      "fact": "小泉氏は「積極的に情報得ず」特別防衛監察が初期報告 陸尉死亡",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 3,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:43:20.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/010/365000c",
-          "publishedAt": "2026-12-25T12:43:20.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "小泉氏は「積極的に情報得ず」特別防衛監察が初期報告 陸尉死亡",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-b6d7d97baaf9157c",
-      "title": "[ITmedia News] “期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
-      "summary": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。",
-      "fact": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "AI・IT",
-      "tags": [
-        "AI・IT",
-        "国際"
-      ],
-      "minutes": 2,
-      "priority": 3,
-      "breaking": false,
-      "publishedAt": "2026-12-25T09:00:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "ITmedia",
-          "type": "専門メディア",
-          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421",
-          "publishedAt": "2026-12-25T09:00:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactle…",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-c6e3c38700c0397a",
-      "title": "「あり得ない…」 同業者も驚く麻生コンクリート不正の中間報告",
-      "summary": "「あり得ない…」 同業者も驚く麻生コンクリート不正の中間報告",
-      "fact": "「あり得ない…」 同業者も驚く麻生コンクリート不正の中間報告",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 0,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:35:57.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/020/386000c",
-          "publishedAt": "2026-12-25T12:35:57.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "「あり得ない…」 同業者も驚く麻生コンクリート不正の中間報告",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-461fb30344cf74bc",
-      "title": "三浦が首位発進 2位中田、3位佐藤 全日本フィギュア男子SP",
-      "summary": "三浦が首位発進 2位中田、3位佐藤 全日本フィギュア男子SP",
-      "fact": "三浦が首位発進 2位中田、3位佐藤 全日本フィギュア男子SP",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 0,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:33:22.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "毎日新聞",
-          "type": "報道機関",
-          "url": "https://mainichi.jp/articles/20261225/k00/00m/050/423000c",
-          "publishedAt": "2026-12-25T12:33:22.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "三浦が首位発進 2位中田、3位佐藤 全日本フィギュア男子SP",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-88edf9437c242922",
-      "title": "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣",
-      "summary": "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣",
-      "fact": "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 0,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:26:21.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT428FVDTULFA02MM.html",
-          "publishedAt": "2026-12-25T12:26:21.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "マイナの信頼、また揺らぐ 流出に識者｢設計の基本ができていない｣",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-1fe35de57d5a3ec9",
-      "title": "出国税の流用見直しへ クマ対策などへの充当、来年度に大幅削減",
-      "summary": "出国税の流用見直しへ クマ対策などへの充当、来年度に大幅削減",
-      "fact": "出国税の流用見直しへ クマ対策などへの充当、来年度に大幅削減",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 0,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:21:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT2TNBVDTULFA011M.html",
-          "publishedAt": "2026-12-25T12:21:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "出国税の流用見直しへ クマ対策などへの充当、来年度に大幅削減",
-        "現在は1つの配信元から確認しています。",
-        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
-      ],
-      "analysisMode": "semantic-rules-v2",
-      "semanticClusterSize": 1,
-      "alternateTitles": []
-    },
-    {
-      "id": "news-6b6f5cb0c6500f78",
-      "title": "最終盤の宮崎県知事選 元現新3人の候補者、県内巡りそれぞれに訴え",
-      "summary": "最終盤の宮崎県知事選 元現新3人の候補者、県内巡りそれぞれに訴え",
-      "fact": "最終盤の宮崎県知事選 元現新3人の候補者、県内巡りそれぞれに訴え",
-      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
-      "importance": "制度、生活、交通、地域社会への影響を確認する必要があるニュースです。",
-      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
-      "category": "国内",
-      "tags": [
-        "国内"
-      ],
-      "minutes": 1,
-      "priority": 0,
-      "breaking": false,
-      "publishedAt": "2026-12-25T12:15:00.000Z",
-      "duplicateCount": 1,
-      "sources": [
-        {
-          "name": "朝日新聞デジタル",
-          "type": "報道機関",
-          "url": "http://www.asahi.com/articles/ASVDT34DYVDTTNAB005M.html",
-          "publishedAt": "2026-12-25T12:15:00.000Z"
-        }
-      ],
-      "confidence": 57,
-      "consensus": "単独報道",
-      "keyPoints": [
-        "最終盤の宮崎県知事選 元現新3人の候補者、県内巡りそれぞれに訴え",
         "現在は1つの配信元から確認しています。",
         "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
       ],
@@ -3688,11 +3685,84 @@
       "analysisMode": "semantic-rules-v2",
       "semanticClusterSize": 1,
       "alternateTitles": []
+    },
+    {
+      "id": "news-bafadde90c30290f",
+      "title": "中国製AIモデル「Hy4.1-flash」が無償公開される、GGUF版が同時公開されローカル実行も可能",
+      "summary": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 続きを読む...",
+      "fact": "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 続きを読む...",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "利用中のサービス、業務環境、端末、セキュリティの選択に影響する可能性があります。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "AI・IT",
+      "tags": [
+        "AI・IT",
+        "国際"
+      ],
+      "minutes": 1,
+      "priority": 0,
+      "breaking": false,
+      "publishedAt": "2026-12-25T09:10:00.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GIGAZINE",
+          "type": "専門メディア",
+          "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash",
+          "publishedAt": "2026-12-25T09:10:00.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "中国の大手テクノロジー企業であるTencentがAIモデル「Hy4.1-flash」を2026年12月24日に公開しました。 続きを読む...",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
+    },
+    {
+      "id": "news-52a43b9c0e2529cd",
+      "title": "【アークナイツ：エンドフィールド】ロドス・アイランド号に帰還した管理人を待ち受ける壮絶なストーリーと新たな戦い！ Ver.2.0先行プレイレポ新キャラのワルファリン＆ナンチーも先行体験！",
+      "summary": "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
+      "fact": "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
+      "background": "配信元が公開した見出しと概要をもとに、出来事の要点を整理しています。",
+      "importance": "発売予定、価格、対応機種、遊べる内容の判断に関係する情報です。",
+      "outlook": "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。",
+      "category": "ゲーム",
+      "tags": [
+        "ゲーム"
+      ],
+      "minutes": 1,
+      "priority": 0,
+      "breaking": false,
+      "publishedAt": "2026-12-25T06:31:27.000Z",
+      "duplicateCount": 1,
+      "sources": [
+        {
+          "name": "GAME Watch",
+          "type": "専門メディア",
+          "url": "https://game.watch.impress.co.jp/docs/preview/2167174.html",
+          "publishedAt": "2026-12-25T06:31:27.000Z"
+        }
+      ],
+      "confidence": 57,
+      "consensus": "単独報道",
+      "keyPoints": [
+        "GRYPHLINEは、3Dリアルタイム戦略アクションRPG「アークナイツ：エンドフィールド（以降：エンドフィールド）」の大型アップデートとなる「Ver.2.0」のリリースを控えている。",
+        "現在は1つの配信元から確認しています。",
+        "追加発表や続報で内容が更新される可能性があります。元記事の更新時刻と公式発表を確認してください。"
+      ],
+      "analysisMode": "semantic-rules-v2",
+      "semanticClusterSize": 1,
+      "alternateTitles": []
     }
   ],
   "totalClustersBeforeCuration": 150,
-  "totalClustersBeforeSemanticMerge": 148,
-  "totalClustersAfterSemanticMerge": 143,
+  "totalClustersBeforeSemanticMerge": 147,
+  "totalClustersAfterSemanticMerge": 142,
   "semanticDeduplication": {
     "algorithm": "title-summary-entity-semantic-v2",
     "threshold": 0.54,
@@ -3701,7 +3771,7 @@
   },
   "curation": {
     "algorithm": "semantic-cluster-and-source-category-balance-v2",
-    "removedGenericAlerts": 2,
+    "removedGenericAlerts": 3,
     "maxItems": 110,
     "maxPerCategory": 28,
     "maxPerPrimarySource": 24

@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f7fc">
+<title>9連カウンター</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;color:#15243d;background:#f4f7fc;font-synthesis:none;--blue:#1767d7;--line:#dce5f2}
+*{box-sizing:border-box}
+body{margin:0}
+button,input,a{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button,input{font:inherit}
+button{cursor:pointer;border:0}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #75a9ff;outline-offset:2px}
+button:disabled{opacity:.38;cursor:default}
+.shell{width:min(100%,640px);margin:auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;padding:max(12px,env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(10px,env(safe-area-inset-left));gap:10px}
+header{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:36px}
+.brand{display:flex;align-items:center;gap:9px;min-width:0}
+.back{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);background:white;color:#36516f;text-decoration:none;border-radius:10px;font-size:22px}
+h1{font-size:20px;margin:0;letter-spacing:-.04em;white-space:nowrap}
+.version{font-size:11px;color:#71839d}
+.summary{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 15px;background:#123d7c;color:white;border-radius:15px}
+.summary-label{font-size:12px;color:#d6e6ff;font-weight:600}
+.total{font-size:clamp(26px,7vw,38px);font-weight:780;line-height:1.06;font-variant-numeric:tabular-nums;letter-spacing:-.04em;overflow-wrap:anywhere}
+.total-wrap{min-width:0}
+.reset-all{flex:none;background:#ffffff1c;border:1px solid #ffffff60;color:white;padding:10px 12px;border-radius:9px;font-size:12px;font-weight:700;min-height:40px}
+.grid{flex:1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:repeat(3,minmax(118px,1fr));gap:8px}
+.counter{display:flex;flex-direction:column;min-width:0;background:white;border:1px solid var(--line);border-radius:14px;padding:7px;box-shadow:0 2px 7px #203a6208;gap:5px;overflow:hidden}
+.name{min-width:0;width:100%;border:0;border-bottom:1px solid #e4eaf3;border-radius:0;text-align:center;font-size:16px;line-height:1.35;padding:2px 0 4px;background:transparent;color:#3c536f;font-weight:600}
+.name:focus{border-color:var(--blue);background:#f4f8ff}
+.increment{min-height:51px;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;border-radius:9px;background:#eaf2ff;color:#105aba;padding:3px 2px;user-select:none}
+.increment:active{background:#cddfff}
+.count{max-width:100%;font-size:clamp(30px,8.8vw,48px);font-weight:780;letter-spacing:-.06em;line-height:1.05;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.count.compact{font-size:clamp(18px,5vw,30px)}
+.count.tiny{font-size:clamp(13px,3.3vw,22px)}
+.plus-mark{color:var(--blue);font-weight:700;font-size:16px;line-height:1.05}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.controls button{min-height:34px;background:#f2f5f9;color:#5b6f89;border-radius:8px;line-height:1;font-weight:700;font-size:21px;user-select:none}
+.controls button:active:not(:disabled){background:#dde7f6}
+.controls .reset{font-size:18px}
+footer{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#6d7d93;font-size:11px;line-height:1.3}
+#saveStatus{white-space:nowrap}
+#saveStatus.error{color:#a73930;white-space:normal}
+dialog{width:min(90%,350px);border:1px solid var(--line);border-radius:18px;padding:20px;color:#15243d;box-shadow:0 24px 80px #111d3b40}
+dialog::backdrop{background:#12233c74}
+dialog h2{font-size:19px;margin:0 0 9px}
+dialog p{font-size:14px;line-height:1.55;color:#506079;margin:0 0 20px}
+.dialog-buttons{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.dialog-buttons button{padding:12px 5px;border-radius:9px;font-size:14px;font-weight:700}
+.cancel{background:#edf2f8;color:#435775}
+.confirm{background:#bd3544;color:white}
+@media(max-height:650px){
+.shell{gap:7px;padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(7px,env(safe-area-inset-bottom))}
+.summary{padding:8px 12px}
+.grid{gap:6px;grid-template-rows:repeat(3,minmax(118px,1fr))}
+.counter{padding:5px;gap:4px}
+.name{padding:1px 0 3px}
+.controls button{min-height:31px}
+}
+@media(min-width:600px){.shell{padding-left:16px;padding-right:16px;gap:12px}.grid{gap:12px}.counter{padding:12px;gap:9px}.controls button{min-height:44px}}
+@media(prefers-reduced-motion:no-preference){.increment,.controls button{transition:background .1s}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header>
+  <div class="brand"><a class="back" href="../" aria-label="アプリ一覧に戻る">‹</a><h1>9連カウンター</h1></div>
+  <span class="version">v1.0.0</span>
+</header>
+<section class="summary" aria-label="合計">
+  <div class="total-wrap"><div class="summary-label">合計カウント</div><div class="total" id="total" aria-live="polite">0</div></div>
+  <button type="button" class="reset-all" id="resetAll">全リセット</button>
+</section>
+<section class="grid" id="grid" aria-label="9個のカウンター"></section>
+<footer><span>数字をタップして +1／名前は変更可能</span><span id="saveStatus" role="status">自動保存</span></footer>
+</main>
+<dialog id="resetDialog" aria-labelledby="dialogTitle" aria-describedby="dialogText">
+<h2 id="dialogTitle">リセットしますか？</h2>
+<p id="dialogText"></p>
+<div class="dialog-buttons"><button type="button" class="cancel" id="cancel" autofocus>キャンセル</button><button type="button" class="confirm" id="confirm">リセット</button></div>
+</dialog>
+<script>
+(() => {
+  "use strict";
+  const KEY = "apps.nine-counter.v1";
+  const MAX = 999999999;
+  const SIZE = 9;
+  const formatter = new Intl.NumberFormat("ja-JP");
+  const blankName = i => "No." + (i + 1);
+  const initial = () => Array.from({length: SIZE}, (_, i) => ({name: blankName(i), count: 0}));
+  const normalizeName = (name, i) => typeof name === "string" && name.trim() ? name.trim().slice(0, 24) : blankName(i);
+  const saveStatus = document.getElementById("saveStatus");
+  let state = initial();
+  const setStorageStatus = success => {
+    saveStatus.textContent = success ? "自動保存" : "保存できません";
+    saveStatus.classList.toggle("error", !success);
+  };
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (raw) {
+      const saved = JSON.parse(raw);
+      if (Array.isArray(saved)) {
+        state = initial().map((entry, i) => {
+          const old = saved[i];
+          if (!old || typeof old !== "object") return entry;
+          return {name: normalizeName(old.name, i), count: Number.isInteger(old.count) ? Math.max(0, Math.min(MAX, old.count)) : 0};
+        });
+      }
+    }
+  } catch (_) { setStorageStatus(false); }
+  const save = () => {
+    try { localStorage.setItem(KEY, JSON.stringify(state)); setStorageStatus(true); }
+    catch (_) { setStorageStatus(false); }
+  };
+
+  const grid = document.getElementById("grid");
+  const total = document.getElementById("total");
+  const resetAll = document.getElementById("resetAll");
+  const dialog = document.getElementById("resetDialog");
+  const dialogText = document.getElementById("dialogText");
+  const dialogTitle = document.getElementById("dialogTitle");
+  let resetTarget = null;
+  const refs = [];
+
+  function updateTotal() {
+    const sum = state.reduce((acc, item) => acc + item.count, 0);
+    total.textContent = formatter.format(sum);
+    resetAll.disabled = sum === 0;
+  }
+  function updateCard(i) {
+    const {name, count} = state[i];
+    const ref = refs[i];
+    const display = formatter.format(count);
+    ref.count.textContent = display;
+    ref.count.classList.toggle("compact", display.length > 4);
+    ref.count.classList.toggle("tiny", display.length > 8);
+    const title = name.trim() || blankName(i);
+    ref.plus.setAttribute("aria-label", title + " を1増やす（現在 " + display + "）");
+    ref.minus.setAttribute("aria-label", title + " を1減らす");
+    ref.reset.setAttribute("aria-label", title + " をリセット");
+    ref.minus.disabled = count === 0;
+    ref.reset.disabled = count === 0;
+    ref.plus.disabled = count === MAX;
+  }
+  function change(i, delta) {
+    const next = Math.max(0, Math.min(MAX, state[i].count + delta));
+    if (next === state[i].count) return;
+    state[i].count = next;
+    updateCard(i);
+    updateTotal();
+    save();
+  }
+  function askReset(i) {
+    resetTarget = i;
+    dialogTitle.textContent = i === -1 ? "全カウンターをリセット？" : "カウンターをリセット？";
+    dialogText.textContent = i === -1 ? "9個すべてのカウントを0に戻します。名前は保持されます。" : (state[i].name.trim() || blankName(i)) + " のカウントを0に戻します。";
+    dialog.showModal();
+  }
+  state.forEach((item, i) => {
+    const card = document.createElement("article");
+    card.className = "counter";
+    card.innerHTML = '<input class="name" type="text" maxlength="24" spellcheck="false" autocomplete="off"><button class="increment" type="button"><span class="count">0</span><span class="plus-mark" aria-hidden="true">＋</span></button><div class="controls"><button type="button" class="minus" title="1減らす">−</button><button type="button" class="reset" title="リセット">↺</button></div>';
+    const ref = {name: card.querySelector(".name"), count: card.querySelector(".count"), plus: card.querySelector(".increment"), minus: card.querySelector(".minus"), reset: card.querySelector(".reset")};
+    ref.name.value = item.name;
+    ref.name.setAttribute("aria-label", (i + 1) + "番カウンターの名前");
+    ref.name.addEventListener("input", () => {
+      state[i].name = ref.name.value;
+      updateCard(i);
+      save();
+    });
+    ref.name.addEventListener("blur", () => {
+      state[i].name = normalizeName(ref.name.value, i);
+      ref.name.value = state[i].name;
+      updateCard(i);
+      save();
+    });
+    ref.name.addEventListener("keydown", event => {
+      if (event.key === "Enter" && !event.isComposing) ref.name.blur();
+    });
+    ref.plus.addEventListener("click", () => change(i, 1));
+    ref.minus.addEventListener("click", () => change(i, -1));
+    ref.reset.addEventListener("click", () => askReset(i));
+    refs.push(ref);
+    grid.appendChild(card);
+    updateCard(i);
+  });
+  resetAll.addEventListener("click", () => askReset(-1));
+  document.getElementById("cancel").addEventListener("click", () => dialog.close());
+  document.getElementById("confirm").addEventListener("click", () => {
+    if (resetTarget === -1) state.forEach((item, i) => { item.count = 0; updateCard(i); });
+    else if (Number.isInteger(resetTarget) && resetTarget >= 0 && resetTarget < SIZE) {
+      state[resetTarget].count = 0;
+      updateCard(resetTarget);
+    }
+    updateTotal();
+    save();
+    dialog.close();
+  });
+  dialog.addEventListener("close", () => { resetTarget = null; });
+  updateTotal();
+})();
+</script>
+</body>
+</html>

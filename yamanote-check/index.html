@@ -28,7 +28,7 @@ button{background:#fff;border:1px solid var(--line);color:#315b2e;border-radius:
 </head>
 <body>
 <main class="shell">
-<header><a class="back" href="../" aria-label="MY APPSに戻る">‹</a><h1>山手線一周マップ</h1><span class="version">v1.0.1</span></header>
+<header><a class="back" href="../" aria-label="MY APPSに戻る">‹</a><h1>山手線一周マップ</h1><span class="version">v1.0.2</span></header>
 <section class="map" aria-label="山手線の全30駅">
 <svg id="map" viewBox="0 0 400 600" role="group" aria-label="駅を選択できる山手線路線図">
 <g id="track"></g><g id="distances"></g><g id="stations"></g>
@@ -38,13 +38,14 @@ button{background:#fff;border:1px solid var(--line);color:#315b2e;border-radius:
 <text x="200" y="300" font-size="13" fill="#62745d">/ 30 駅</text>
 <rect x="153" y="315" width="94" height="6" rx="3" fill="#e6eee2"/><rect id="progress" x="153" y="315" width="0" height="6" rx="3" fill="#79b83c"/>
 <text id="percent" x="200" y="345" font-size="15" font-weight="700" fill="#315b2e">0%</text>
-<text id="total" x="200" y="373" font-size="12" fill="#52674c">一周 34.5 km</text>
-<text x="200" y="394" font-size="11" fill="#62745d">駅をタップ</text>
+<text x="200" y="370" font-size="12" font-weight="700" fill="#52674c">残り距離</text>
+<text id="remaining" x="200" y="395" font-size="23" font-weight="800" fill="#214e22" font-variant-numeric="tabular-nums">34.5 km</text>
+<text id="total" x="200" y="416" font-size="11" fill="#52674c">一周 34.5 km</text>
 </g>
 </svg>
 </section>
 <div class="summary"><div class="legend"><span><i class="key"></i> 未チェック</span><span><i class="key on"></i> チェック済み</span></div><button id="reset" type="button" disabled>リセット</button></div>
-<p class="note">駅間距離：営業キロ（km）・徒歩距離ではありません ・ <a href="https://dash-dash-dash.jp/archives/58167.html" target="_blank" rel="noopener noreferrer">距離出典</a></p>
+<p class="note">営業キロ（徒歩距離ではありません）・両端の駅をチェックした区間を移動済みと計算 ・ <a href="https://dash-dash-dash.jp/archives/58167.html" target="_blank" rel="noopener noreferrer">距離出典</a></p>
 <p id="status" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
 </main>
 <script>
@@ -97,15 +98,20 @@ names.forEach((name,i)=>{
   nodes.push(g);
 });
 function save(){try{localStorage.setItem(key,JSON.stringify([...checked]));}catch{}}
+// A leg is complete only when both adjacent stations are checked, including the closing leg.
+const totalTenths=distances.reduce((sum,d)=>sum+Math.round(d*10),0);
+function remainingTenths(){return distances.reduce((sum,d,i)=>sum+(checked.has(i)&&checked.has((i+1)%names.length)?0:Math.round(d*10)),0);}
 function render(){
   nodes.forEach((g,i)=>{const on=checked.has(i);g.classList.toggle('active',on);g.setAttribute('aria-pressed',String(on));});
   $('count').textContent=checked.size;
   $('percent').textContent=(checked.size/names.length*100).toFixed(0)+'%';
   $('progress').setAttribute('width',94*checked.size/names.length);
+  const remaining=(remainingTenths()/10).toFixed(1);
+  $('remaining').textContent=remaining+' km';
   $('reset').disabled=checked.size===0;
-  $('status').textContent=checked.size+'駅チェック済み。残り'+(names.length-checked.size)+'駅。';
+  $('status').textContent=checked.size+'駅チェック済み。残り'+(names.length-checked.size)+'駅、'+remaining+'km。';
 }
-$('total').textContent='一周 '+distances.reduce((a,b)=>a+b,0).toFixed(1)+' km';
+$('total').textContent='一周 '+(totalTenths/10).toFixed(1)+' km';
 $('reset').addEventListener('click',()=>{if(checked.size&&confirm('すべての駅を白色に戻しますか？')){checked.clear();save();render();}});
 render();
 </script>

@@ -28,7 +28,7 @@ button{background:#fff;border:1px solid var(--line);color:#315b2e;border-radius:
 </head>
 <body>
 <main class="shell">
-<header><a class="back" href="../" aria-label="MY APPSに戻る">‹</a><h1>山手線一周マップ</h1><span class="version">v1.0.0</span></header>
+<header><a class="back" href="../" aria-label="MY APPSに戻る">‹</a><h1>山手線一周マップ</h1><span class="version">v1.0.1</span></header>
 <section class="map" aria-label="山手線の全30駅">
 <svg id="map" viewBox="0 0 400 600" role="group" aria-label="駅を選択できる山手線路線図">
 <g id="track"></g><g id="distances"></g><g id="stations"></g>
@@ -59,7 +59,8 @@ const $=id=>document.getElementById(id);
 const ns='http://www.w3.org/2000/svg';
 function el(tag,attrs,parent,value){const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(value!==undefined)n.textContent=value;parent.appendChild(n);return n;}
 function point(i){
-  const j=(i-8+30)%30;
+  // Shinjuku (index 16) sits at the bottom; Kanda at the top.
+  const j=(i-1+30)%30;
   if(j===0)return {x:200,y:34,side:0};
   if(j===15)return {x:200,y:566,side:0};
   const left=j<15,k=left?j-1:29-j;
@@ -73,10 +74,10 @@ const nodes=[];
 names.forEach((name,i)=>{
   const p=points[i],q=points[(i+1)%names.length];
   const mx=(p.x+q.x)/2,my=(p.y+q.y)/2;
-  const dx=200-mx,dy=300-my;
+  const dx=q.x-p.x,dy=q.y-p.y;
   const length=Math.hypot(dx,dy)||1;
-  // Keep distance labels inside the loop and near the corresponding segment.
-  el('text',{x:mx+dx/length*18,y:my+dy/length*18+4,'text-anchor':'middle',class:'distance'},$('distances'),distances[i].toFixed(1));
+  // Offset perpendicular to the segment, toward the inside of the loop.
+  el('text',{x:mx+dy/length*20,y:my-dx/length*20+4,'text-anchor':'middle',class:'distance'},$('distances'),distances[i].toFixed(1));
   const g=el('g',{class:'station',role:'button',tabindex:'0','aria-label':name,'aria-pressed':'false'},$('stations'));
   el('circle',{cx:p.x,cy:p.y,r:17,fill:'transparent'},g);
   el('circle',{cx:p.x,cy:p.y,r:9,class:'dot'},g);

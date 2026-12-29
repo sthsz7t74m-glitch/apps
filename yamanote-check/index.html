@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4f8f0">
+<title>山手線一周マップ</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",sans-serif;color:#173b22;background:#f4f8f0;--green:#79b83c;--line:#dbe8d6}
+*{box-sizing:border-box}
+body{margin:0}
+button,a,[role=button]{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button,a{font:inherit}
+.shell{width:min(100%,540px);margin:auto;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;gap:8px;padding:max(10px,env(safe-area-inset-top)) max(8px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-left))}
+header{display:flex;align-items:center;gap:9px;padding:0 4px}.back{display:grid;place-items:center;width:36px;height:36px;border:1px solid var(--line);border-radius:11px;text-decoration:none;background:#fff;color:#356b32;font-size:25px}
+h1{font-size:20px;line-height:1.2;margin:0;letter-spacing:-.04em}.version{margin-left:auto;color:#63785d;font-size:11px}
+.map{background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 4px 16px #294b1710;display:flex;align-items:center;justify-content:center;min-height:0;flex:1}
+svg{display:block;width:100%;height:auto;max-height:calc(100dvh - 132px);overflow:visible;user-select:none}
+.station{cursor:pointer;outline:none}.station .dot{fill:#fff;stroke:#5c9731;stroke-width:2.5}.station.active .dot{fill:var(--green);stroke:#447c20}.station.active .name{fill:#397020;font-weight:800}.station:focus-visible .dot{stroke:#153f85;stroke-width:4}
+.name{font-size:13px;font-weight:650;fill:#213e26;pointer-events:none}.distance{font-size:11px;font-weight:600;fill:#56714b;pointer-events:none;font-variant-numeric:tabular-nums}
+.summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:0 4px}
+.legend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;color:#42593d;font-size:12px}.legend span{display:flex;align-items:center;gap:4px}.key{display:inline-block;width:12px;height:12px;border:2px solid #5c9731;border-radius:50%;background:white}.key.on{background:var(--green)}
+button{background:#fff;border:1px solid var(--line);color:#315b2e;border-radius:10px;padding:10px 13px;font-size:13px;font-weight:700;cursor:pointer}button:disabled{opacity:.45;cursor:default}button:focus-visible,a:focus-visible{outline:3px solid #4f8ad8;outline-offset:2px}
+.note{margin:0;text-align:center;color:#62745d;font-size:10px}.note a{color:inherit}
+@media(max-height:620px){.shell{gap:4px}svg{max-height:calc(100dvh - 110px)}.note{font-size:9px}button{padding:7px 10px}}
+@media(min-width:650px){svg{max-height:720px}}
+</style>
+</head>
+<body>
+<main class="shell">
+<header><a class="back" href="../" aria-label="MY APPSに戻る">‹</a><h1>山手線一周マップ</h1><span class="version">v1.0.0</span></header>
+<section class="map" aria-label="山手線の全30駅">
+<svg id="map" viewBox="0 0 400 600" role="group" aria-label="駅を選択できる山手線路線図">
+<g id="track"></g><g id="distances"></g><g id="stations"></g>
+<g text-anchor="middle" pointer-events="none">
+<text x="200" y="235" font-size="14" font-weight="700" fill="#609c36">JR 山手線</text>
+<text id="count" x="200" y="278" font-size="43" font-weight="800" fill="#214e22" font-variant-numeric="tabular-nums">0</text>
+<text x="200" y="300" font-size="13" fill="#62745d">/ 30 駅</text>
+<rect x="153" y="315" width="94" height="6" rx="3" fill="#e6eee2"/><rect id="progress" x="153" y="315" width="0" height="6" rx="3" fill="#79b83c"/>
+<text id="percent" x="200" y="345" font-size="15" font-weight="700" fill="#315b2e">0%</text>
+<text id="total" x="200" y="373" font-size="12" fill="#52674c">一周 34.5 km</text>
+<text x="200" y="394" font-size="11" fill="#62745d">駅をタップ</text>
+</g>
+</svg>
+</section>
+<div class="summary"><div class="legend"><span><i class="key"></i> 未チェック</span><span><i class="key on"></i> チェック済み</span></div><button id="reset" type="button" disabled>リセット</button></div>
+<p class="note">駅間距離：営業キロ（km）・徒歩距離ではありません ・ <a href="https://dash-dash-dash.jp/archives/58167.html" target="_blank" rel="noopener noreferrer">距離出典</a></p>
+<p id="status" role="status" style="position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)"></p>
+</main>
+<script>
+'use strict';
+const names=['東京','神田','秋葉原','御徒町','上野','鶯谷','日暮里','西日暮里','田端','駒込','巣鴨','大塚','池袋','目白','高田馬場','新大久保','新宿','代々木','原宿','渋谷','恵比寿','目黒','五反田','大崎','品川','高輪ゲートウェイ','田町','浜松町','新橋','有楽町'];
+// Each value is the operating distance from names[i] to names[(i+1)%30].
+const distances=[1.3,.7,1,.6,1.1,1.1,.5,.8,1.6,.7,1.1,1.8,1.2,.9,1.4,1.3,.7,1.5,1.2,1.6,1.5,1.2,.9,2,.9,1.3,1.5,1.2,1.1,.8];
+const key='apps.yamanote-check.v1';
+let checked=new Set();
+try{const saved=JSON.parse(localStorage.getItem(key)||'[]');if(Array.isArray(saved))checked=new Set(saved.filter(i=>Number.isInteger(i)&&i>=0&&i<names.length));}catch{}
+const $=id=>document.getElementById(id);
+const ns='http://www.w3.org/2000/svg';
+function el(tag,attrs,parent,value){const n=document.createElementNS(ns,tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(value!==undefined)n.textContent=value;parent.appendChild(n);return n;}
+function point(i){
+  const j=(i-8+30)%30;
+  if(j===0)return {x:200,y:34,side:0};
+  if(j===15)return {x:200,y:566,side:0};
+  const left=j<15,k=left?j-1:29-j;
+  const edge=Math.min(k,13-k);
+  const x=edge===0?145:edge===1?112:100;
+  return {x:left?x:400-x,y:62+k*(476/13),side:left?-1:1};
+}
+const points=names.map((_,i)=>point(i));
+el('polygon',{points:points.map(p=>p.x+','+p.y).join(' '),fill:'none',stroke:'#86ba48','stroke-width':6,'stroke-linejoin':'round'},$('track'));
+const nodes=[];
+names.forEach((name,i)=>{
+  const p=points[i],q=points[(i+1)%names.length];
+  const mx=(p.x+q.x)/2,my=(p.y+q.y)/2;
+  const dx=200-mx,dy=300-my;
+  const length=Math.hypot(dx,dy)||1;
+  // Keep distance labels inside the loop and near the corresponding segment.
+  el('text',{x:mx+dx/length*18,y:my+dy/length*18+4,'text-anchor':'middle',class:'distance'},$('distances'),distances[i].toFixed(1));
+  const g=el('g',{class:'station',role:'button',tabindex:'0','aria-label':name,'aria-pressed':'false'},$('stations'));
+  el('circle',{cx:p.x,cy:p.y,r:17,fill:'transparent'},g);
+  el('circle',{cx:p.x,cy:p.y,r:9,class:'dot'},g);
+  const labelX=p.x+p.side*14,labelY=p.side?p.y+4:p.y+(p.y<300?-15:22);
+  const label=el('text',{x:labelX,y:labelY,'text-anchor':p.side===-1?'end':p.side===1?'start':'middle',class:'name'},g);
+  if(name==='高輪ゲートウェイ'){
+    el('tspan',{x:labelX,dy:-6},label,'高輪');
+    el('tspan',{x:labelX,dy:13},label,'ゲートウェイ');
+  }else label.textContent=name;
+  // A transparent label box makes the text itself tappable as well.
+  const w=name==='高輪ゲートウェイ'?78:name.length*14;
+  if(p.side)el('rect',{x:p.side<0?labelX-w:labelX,y:p.y-15,width:w,height:30,fill:'transparent'},g);
+  else el('rect',{x:p.x-25,y:p.y<300?p.y-29:p.y+10,width:50,height:23,fill:'transparent'},g);
+  const toggle=()=>{if(checked.has(i))checked.delete(i);else checked.add(i);save();render();};
+  g.addEventListener('click',toggle);
+  g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();if(!e.repeat)toggle();}});
+  nodes.push(g);
+});
+function save(){try{localStorage.setItem(key,JSON.stringify([...checked]));}catch{}}
+function render(){
+  nodes.forEach((g,i)=>{const on=checked.has(i);g.classList.toggle('active',on);g.setAttribute('aria-pressed',String(on));});
+  $('count').textContent=checked.size;
+  $('percent').textContent=(checked.size/names.length*100).toFixed(0)+'%';
+  $('progress').setAttribute('width',94*checked.size/names.length);
+  $('reset').disabled=checked.size===0;
+  $('status').textContent=checked.size+'駅チェック済み。残り'+(names.length-checked.size)+'駅。';
+}
+$('total').textContent='一周 '+distances.reduce((a,b)=>a+b,0).toFixed(1)+' km';
+$('reset').addEventListener('click',()=>{if(checked.size&&confirm('すべての駅を白色に戻しますか？')){checked.clear();save();render();}});
+render();
+</script>
+</body>
+</html>

@@ -3,7 +3,7 @@
 Daily: python3 refresh_menu.py --previous menu-data.json --output menu-data-new.json
 Offline assembly for verified audit fixtures: add --offline-audit DIRECTORY.
 """
-import argparse, collections, concurrent.futures, datetime, gzip, hashlib, json, pathlib, re, sys, time, urllib.request
+import argparse, collections, concurrent.futures, datetime, gzip, hashlib, json, pathlib, re, sys, time, urllib.request, unicodedata
 from html.parser import HTMLParser
 from zoneinfo import ZoneInfo
 
@@ -98,16 +98,18 @@ class DirectoryParser(HTMLParser):
         a=dict(attrs)
         if tag=="a":
             m=re.search(r"menu_detail/\?s_id=(\d+)",a.get("href",""))
-            self.current={"id":m[1],"name":"","pref":self.pref} if m else None
-        if self.current is not None and tag=="div" and "common-shop-list__name" in a.get("class","").split():
-            self.capture=True
-        if self.capture and tag=="br":self.current["name"]+=" "
+            self.current={"id":m[1],"name":"","address":"","pref":self.pref} if m else None
+        if self.current is not None and tag=="div":
+            for key in ("name","address"):
+                if "common-shop-list__"+key in a.get("class","").split():self.capture=key
+        if self.capture and tag=="br":self.current[self.capture]+=" "
     def handle_data(self,data):
-        if self.capture and self.current is not None:self.current["name"]+=data
+        if self.capture and self.current is not None:self.current[self.capture]+=data
     def handle_endtag(self,tag):
         if tag=="div" and self.capture:self.capture=False
         if tag=="a" and self.current:
             self.current["name"]=clean(self.current["name"])
+            self.current["address"]=clean(self.current["address"])
             if self.current["name"]:self.results.append(self.current)
             self.current=None;self.capture=False
 
@@ -253,6 +255,55 @@ def build_snapshot(directory, results, previous, failed, skipped):
     changes={"added":sum(k not in old_ids for k in new_ids),"removed":sum(k not in new_ids for k in old_ids),"priceChanged":sum(k in old_ids and old_ids[k]["prices"]!=r["prices"][:len(old_ids[k]["prices"])] for k,r in new_ids.items())}
     return {"schema":2,"updatedAt":datetime.datetime.now(ZoneInfo("Asia/Tokyo")).isoformat(timespec="seconds"),"sources":[{"name":"全国店舗別公式メニュー","url":BASE}],"priceTiers":TIERS,"counts":counts,"categoryCounts":category_counts,"facetCounts":facet_counts,"tierFacetCounts":tier_facets,"rows":rows,"stores":stores,"patterns":patterns,"coverage":{"directoryCount":len(directory),"checkedCount":checked,"usedCount":len(stores),"prefectures":len({s["pref"] for s in stores if not s["stale"]}),"failed":failed,"skipped":skipped,"patternCount":len(patterns),"tiers":dict(collections.Counter(str(s["tier"]) for s in stores))},"changes":changes}
 
+PREFS='北海道 青森県 岩手県 宮城県 秋田県 山形県 福島県 茨城県 栃木県 群馬県 埼玉県 千葉県 東京都 神奈川県 新潟県 富山県 石川県 福井県 山梨県 長野県 岐阜県 静岡県 愛知県 三重県 滋賀県 京都府 大阪府 兵庫県 奈良県 和歌山県 鳥取県 島根県 岡山県 広島県 山口県 徳島県 香川県 愛媛県 高知県 福岡県 佐賀県 長崎県 熊本県 大分県 宮崎県 鹿児島県 沖縄県'.split()
+def area_lookup(data):
+ result={}
+ for code, item in data['class20s'].items():
+  name=unicodedata.normalize('NFKC',item['name']); city=re.split(r'(?<=[市区町村])(?=\S)',name,1)[0] if not name.endswith(('市','区','町','村')) else name
+  # JMA area splits of municipalities include names after the administrative suffix.
+  city=re.split(r'\(',city)[0]
+  district=unicodedata.normalize('NFKC',data['class15s'][item['parent']]['name'])
+  result.setdefault(int(code[:2]),[]).append((name,city,district))
+ for p in result:result[p].sort(key=lambda v:-len(v[0]))
+ return result
+
+def locate(pref,address,lookup):
+ a=unicodedata.normalize('NFKC',address).replace(' ','');p=PREFS[pref-1];a=a.removeprefix(p)
+ choices=lookup[pref]
+ def found(text):
+  for name,city,district in choices:
+   if text.startswith(name):return city,district
+  for name,city,district in choices:
+   if text.startswith(city) and city:return city,district
+  return None
+ v=found(a)
+ if not v and '郡' in a:v=found(a.split('郡',1)[1])
+ return v
+
+
+def enrich_geography(snapshot,directory,previous,offline=False):
+    """District labels use JMA forecast subdivisions; match official store addresses."""
+    old={s["id"]:s for s in previous.get("stores",[])}
+    addresses={s["id"]:s.get("address","") for s in directory}
+    lookup={}
+    if not offline:
+        try:
+            lookup=area_lookup(json.loads(request_html("https://www.jma.go.jp/bosai/common/const/area.json")))
+        except Exception as e:print("Geographic lookup unavailable: "+str(e),file=sys.stderr)
+    for s in snapshot["stores"]:
+        prev=old.get(s["id"],{})
+        address=addresses.get(s["id"]) or s.get("address") or prev.get("address","")
+        match=locate(s["pref"],address,lookup) if address and s["pref"] in lookup else None
+        if match:
+            city,district=match
+        elif prev.get("address")==address and prev.get("city") and prev.get("district"):
+            city,district=prev["city"],prev["district"]
+        else:
+            city,district="市区町村未分類","地区未分類"
+            print("Store geography unresolved: "+s["name"],file=sys.stderr)
+        s.update(address=address,city=city,district=district)
+    return snapshot
+
 def main():
     parser=argparse.ArgumentParser();parser.add_argument("--output",required=True,type=pathlib.Path);parser.add_argument("--previous",type=pathlib.Path);parser.add_argument("--offline-audit",type=pathlib.Path);parser.add_argument("--workers",type=int,default=6)
     args=parser.parse_args();previous=json.loads(args.previous.read_text("utf-8")) if args.previous and args.previous.exists() else {}
@@ -292,6 +343,7 @@ def main():
     # On first migration do not discard legacy data on any substantial failure.
     if not old and len(failed)>0:raise ValueError("Initial nationwide audit incomplete; retry failed stores before replacing data")
     snapshot=build_snapshot(directory,result,previous,failed,skipped)
+    enrich_geography(snapshot,directory,previous,offline=bool(args.offline_audit))
     args.output.parent.mkdir(parents=True,exist_ok=True)
     temp=args.output.with_suffix(args.output.suffix+".tmp")
     temp.write_text(json.dumps(snapshot,ensure_ascii=False,separators=(",",":"))+"\n","utf-8");temp.replace(args.output)

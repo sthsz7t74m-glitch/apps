@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f7fb">
+<meta name="description" content="サイゼリヤとスシローの注文・会計アプリを選択。">
+<title>注文・会計 | 店舗選択</title>
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue","Hiragino Kaku Gothic ProN",Meiryo,system-ui,sans-serif;color:#18243a;background:#f6f7fb;color-scheme:light;font-size:16px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;min-height:100vh;min-height:100dvh}
+main{width:min(100%,440px);margin:auto;padding:max(28px,env(safe-area-inset-top)) 20px max(24px,env(safe-area-inset-bottom))}
+header{margin:0 0 24px}
+h1{margin:0;letter-spacing:-.045em;font-size:30px;line-height:1.3}
+header p{margin:8px 0 0;color:#64748b;font-size:15px}
+nav{display:grid;gap:12px}
+.restaurant{display:flex;align-items:center;gap:15px;padding:20px 16px;background:white;color:inherit;text-decoration:none;border:1px solid #e1e6ed;border-radius:19px;min-height:112px;box-shadow:0 4px 15px #152c4a09;transition:transform .12s,box-shadow .12s;touch-action:manipulation}
+.restaurant:active{transform:scale(.985)}
+.restaurant:focus-visible{outline:3px solid #2563eb;outline-offset:3px}
+.mark{display:grid;place-items:center;flex:none;width:58px;height:58px;border-radius:17px;font-size:32px;background:var(--tint);line-height:1}
+.saize{--tint:#e7f3e9;--accent:#267343}
+.sushiro{--tint:#fcece9;--accent:#ae3934}
+.detail{flex:1;min-width:0}
+h2{font-size:20px;line-height:1.4;margin:0 0 5px;color:var(--accent)}
+.detail p{margin:0;color:#64748b;font-size:13px;line-height:1.5}
+.arrow{color:var(--accent);font-size:28px;line-height:1;font-weight:400;margin-left:auto}
+footer{margin-top:24px;text-align:center;font-size:12px;line-height:1.6;color:#64748b}
+footer a{color:#55647b;text-decoration:none;display:inline-block;padding:10px 12px}
+@media(max-width:350px){main{padding-inline:14px}.restaurant{gap:11px;padding:16px 12px}.mark{width:47px;height:47px;font-size:27px}h2{font-size:18px}}
+@media(prefers-reduced-motion:reduce){.restaurant{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><h1>注文・会計</h1><p>利用するお店を選択してください。</p></header>
+<nav aria-label="店舗選択">
+<a class="restaurant saize" href="../saizeriya-search/"><span class="mark" aria-hidden="true">🍝</span><div class="detail"><h2>サイゼリヤ</h2><p>注文番号検索・人別会計・深夜料金</p></div><span class="arrow" aria-hidden="true">›</span></a>
+<a class="restaurant sushiro" href="../sushiro-order/"><span class="mark" aria-hidden="true">🍣</span><div class="detail"><h2>スシロー</h2><p>メニュー検索・人別会計・店舗別価格</p></div><span class="arrow" aria-hidden="true">›</span></a>
+</nav>
+<footer>非公式の注文・会計補助ツールです。<br><a href="../">アプリ一覧へ</a></footer>
+</main>
+</body>
+</html>
